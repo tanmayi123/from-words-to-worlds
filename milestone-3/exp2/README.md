@@ -2,10 +2,6 @@
 
 **Author:** Mukul Sridar Haladhi · IE 7615 Deep Learning for AI · Northeastern University
 
-Part of [From Words to Worlds](../../README.md). Images use the shared protocol in
-[`milestone-2/protocol`](../../milestone-2/protocol) (m2-v1) and the captions in
-[`milestone-2/splits`](../../milestone-2/splits).
-
 **Result in one line:** the three connectors reach a held-out cosine to CLIP's states of 0.904 (BERT), 0.913 (T5) and 0.970 (CLIP through the connector) (report Section I); among the four DPM-Solver++ schedules, under three seeds, only trailing spacing is clearly worse on KID×1000, 6.87 [6.28, 8.05] against 4.91 [4.49, 5.87] for leading spacing, and the seed-0 rerun matches the Milestone 2 report to three decimals (report Section IV).
 
 ## What this tests
