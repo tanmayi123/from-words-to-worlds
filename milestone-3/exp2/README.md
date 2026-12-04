@@ -24,17 +24,17 @@
 
 ## How to run
 
-| File | Runtime | What it does | Time |
-|---|---|---|---|
-| `connectors/m3_train_connectors.ipynb` | Kaggle T4 x2 | trains the three connectors, checks they load as `m3_generate.py` loads them | about 2.5 h |
-| `notebooks/m3_t5_test_images.ipynb` | Kaggle T4 x2 | T5 eval_2000 seeds 0-1 and eval_500 seed 2 | 3 h 15 min |
-| `notebooks/m3_m2_prompts_rerun.ipynb` | Kaggle T4 x2 | the 20 M2 prompts, seeds 0-2 | 5 min |
-| `notebooks/m3_schedules_seeds1-2.ipynb` | Kaggle T4 x2 | schedule reruns, seeds 1-2 | 1 h 10 min |
-| `notebooks/m3_schedules_seed0_regen.ipynb` | Kaggle T4 x2 | schedules seed 0, leading seeds 1-2 on captions 0-199 | 40 min |
-| `notebooks/m3_schedule_scoring.ipynb` | Colab T4 | scores the schedules, writes the three schedule tables | 1 h |
-| `notebooks/m3_checks_black_scan_manifest.ipynb` | Colab CPU | split-name fix, black scan, image manifest | 40 min |
-| `notebooks/m3_m1_lora_exclusion_list.ipynb` | any CPU | the M1 LoRA photo list | 2 min |
-| `scripts/make_figures.py` | laptop | the two figures below | seconds |
+| File | What it does |
+|---|---|
+| `connectors/m3_train_connectors.ipynb` | trains the three connectors, checks they load as `m3_generate.py` loads them |
+| `notebooks/m3_t5_test_images.ipynb` | T5 eval_2000 seeds 0-1 and eval_500 seed 2 |
+| `notebooks/m3_m2_prompts_rerun.ipynb` | the 20 M2 prompts, seeds 0-2 |
+| `notebooks/m3_schedules_seeds1-2.ipynb` | schedule reruns, seeds 1-2 |
+| `notebooks/m3_schedules_seed0_regen.ipynb` | schedules seed 0, leading seeds 1-2 on captions 0-199 |
+| `notebooks/m3_schedule_scoring.ipynb` | scores the schedules, writes the three schedule tables |
+| `notebooks/m3_checks_black_scan_manifest.ipynb` | split-name fix, black scan, image manifest |
+| `notebooks/m3_m1_lora_exclusion_list.ipynb` | the M1 LoRA photo list |
+| `scripts/make_figures.py` | the two figures below |
 
 `m3_t5_test_images.ipynb` and `m3_schedule_scoring.ipynb` are saved with their outputs. The other notebooks are clean copies of the cells that were run; their outputs are the runs' `images.csv` and `runs.csv` on the Drive and the files in `results/`.
 
