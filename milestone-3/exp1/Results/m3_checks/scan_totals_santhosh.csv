@@ -1,0 +1,12 @@
+run,images_scanned,flagged,all_black,all_black_not_flagged,flagged_not_black,missing_files,note
+santhosh-clip-eval_2000-g7.5-ddim30-s0-1-2-3-4,10000,40,40,0,0,0,"shared runs/ folder; seed_ids 0 to 4 only, seed_id 5 not included"
+santhosh-clip-eval_500-g7.5-ddim30-s2,500,0,0,0,0,0,shared runs/ folder; same pictures as seed_id 2 of the eval_2000 clip run for these 500 captions
+santhosh-bert-eval_2000-g7.5-ddim30-s1,2000,8,8,0,0,0,shared runs/ folder
+santhosh-bert-eval_500-g7.5-ddim30-s2,500,2,2,0,0,0,shared runs/ folder
+m3_e1/bert,2530,10,10,0,0,0,laptop working folder the two santhosh-bert runs were packed from: same pictures plus 30 unflagged eval_2000 seed_id 0 check pictures; do not count twice
+m3_stress/clip,600,3,3,0,0,0,"laptop only: stress prompts (200 prompts, seed_ids 0 1 2), not in runs/"
+m3_stress/bert,600,1,1,0,0,0,"laptop only: stress prompts (200 prompts, seed_ids 0 1 2), not in runs/"
+m3_stress/clip-connector,600,2,2,0,0,0,"laptop only: stress prompts (200 prompts, seed_ids 0 1 2), not in runs/"
+m3_stress/t5,600,2,2,0,0,0,"laptop only: stress prompts (200 prompts, seed_ids 0 1 2), not in runs/"
+m3_check/clip,10,0,0,0,0,0,"laptop only: shared generation check, not in runs/"
+m3_check/bert,4,0,0,0,0,0,"laptop only: shared generation check, not in runs/"

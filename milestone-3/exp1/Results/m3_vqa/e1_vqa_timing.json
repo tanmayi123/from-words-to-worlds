@@ -1,0 +1,20 @@
+[
+ {
+  "pictures": 6,
+  "seconds": 4.0,
+  "seconds_per_picture": 0.6726,
+  "finished": "2026-12-03 10:07:03"
+ },
+ {
+  "pictures": 2491,
+  "seconds": 711.7,
+  "seconds_per_picture": 0.2857,
+  "finished": "2026-12-03 10:19:43"
+ },
+ {
+  "pictures": 3496,
+  "seconds": 2341.6,
+  "seconds_per_picture": 0.6698,
+  "finished": "2026-12-03 10:59:45"
+ }
+]

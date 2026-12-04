@@ -1,0 +1,23 @@
+{
+ "e2": {
+  "rows": 13100,
+  "paintings": 284,
+  "futures": {
+   "rows": 12576,
+   "present_vqa": 0.7758428753180662,
+   "present_m2_rule": 0.7550095419847328
+  },
+  "originals": {
+   "rows": 524,
+   "present_vqa": 0.7194656488549618,
+   "rows_with_m2_rule": 524,
+   "present_m2_rule": 0.6374045801526718
+  }
+ },
+ "e3": {
+  "rows": 3399,
+  "captions": 839,
+  "present_vqa": 0.9429243895263313,
+  "present_m2_rule": 0.9446896145925272
+ }
+}

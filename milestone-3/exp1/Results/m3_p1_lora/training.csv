@@ -1,0 +1,5 @@
+object,name,exit_code,minutes,gpu_mib_before,gpu_mib_peak_total,gpu_mib_peak_added,torch_max_allocated_mib,torch_max_reserved_mib,out_of_memory,weights,weights_sha256
+OBJ012,computer keyboard,0,8.71,3144,6232,3088,3784.7,4212.0,0,data/m3_p1_lora/lora/OBJ012/pytorch_lora_weights.safetensors,556eb70de178
+OBJ037,candle,0,8.54,2038,6247,4209,3784.7,4212.0,0,data/m3_p1_lora/lora/OBJ037/pytorch_lora_weights.safetensors,9310749f7810
+OBJ041,table fan,0,9.27,1872,6335,4463,3784.7,4212.0,0,data/m3_p1_lora/lora/OBJ041/pytorch_lora_weights.safetensors,cc81bdbc9fc6
+OBJ046,smartwatch,0,9.75,1960,6344,4384,3784.7,4212.0,0,data/m3_p1_lora/lora/OBJ046/pytorch_lora_weights.safetensors,28f0a9790929

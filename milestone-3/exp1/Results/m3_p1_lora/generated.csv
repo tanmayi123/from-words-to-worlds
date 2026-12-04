@@ -1,0 +1,401 @@
+object,name,kind,prompt_no,seed_id,seed,prompt,file,flagged,seconds
+OBJ012,computer keyboard,control,0,0,0,a photo of computer keyboard,pictures/OBJ012/control/p0_s0.png,0,9.157
+OBJ012,computer keyboard,control,0,1,100000,a photo of computer keyboard,pictures/OBJ012/control/p0_s1.png,0,7.253
+OBJ012,computer keyboard,control,0,2,200000,a photo of computer keyboard,pictures/OBJ012/control/p0_s2.png,0,7.43
+OBJ012,computer keyboard,control,0,3,300000,a photo of computer keyboard,pictures/OBJ012/control/p0_s3.png,0,7.443
+OBJ012,computer keyboard,control,0,4,400000,a photo of computer keyboard,pictures/OBJ012/control/p0_s4.png,0,7.507
+OBJ012,computer keyboard,control,0,5,500000,a photo of computer keyboard,pictures/OBJ012/control/p0_s5.png,0,7.551
+OBJ012,computer keyboard,control,0,6,600000,a photo of computer keyboard,pictures/OBJ012/control/p0_s6.png,0,7.571
+OBJ012,computer keyboard,control,0,7,700000,a photo of computer keyboard,pictures/OBJ012/control/p0_s7.png,1,7.561
+OBJ012,computer keyboard,control,0,8,800000,a photo of computer keyboard,pictures/OBJ012/control/p0_s8.png,0,7.58
+OBJ012,computer keyboard,control,0,9,900000,a photo of computer keyboard,pictures/OBJ012/control/p0_s9.png,0,7.628
+OBJ012,computer keyboard,control,1,0,1,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s0.png,0,7.597
+OBJ012,computer keyboard,control,1,1,100001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s1.png,0,7.601
+OBJ012,computer keyboard,control,1,2,200001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s2.png,0,7.593
+OBJ012,computer keyboard,control,1,3,300001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s3.png,1,7.538
+OBJ012,computer keyboard,control,1,4,400001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s4.png,0,7.651
+OBJ012,computer keyboard,control,1,5,500001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s5.png,0,7.564
+OBJ012,computer keyboard,control,1,6,600001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s6.png,0,7.567
+OBJ012,computer keyboard,control,1,7,700001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s7.png,0,7.586
+OBJ012,computer keyboard,control,1,8,800001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s8.png,0,7.604
+OBJ012,computer keyboard,control,1,9,900001,a photo of computer keyboard on a wooden table,pictures/OBJ012/control/p1_s9.png,1,7.602
+OBJ012,computer keyboard,control,2,0,2,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s0.png,0,7.622
+OBJ012,computer keyboard,control,2,1,100002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s1.png,1,7.539
+OBJ012,computer keyboard,control,2,2,200002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s2.png,0,7.581
+OBJ012,computer keyboard,control,2,3,300002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s3.png,0,7.554
+OBJ012,computer keyboard,control,2,4,400002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s4.png,0,7.605
+OBJ012,computer keyboard,control,2,5,500002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s5.png,0,7.563
+OBJ012,computer keyboard,control,2,6,600002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s6.png,0,7.648
+OBJ012,computer keyboard,control,2,7,700002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s7.png,0,7.581
+OBJ012,computer keyboard,control,2,8,800002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s8.png,0,7.608
+OBJ012,computer keyboard,control,2,9,900002,a photo of computer keyboard in a living room,pictures/OBJ012/control/p2_s9.png,1,7.61
+OBJ012,computer keyboard,control,3,0,3,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s0.png,1,7.606
+OBJ012,computer keyboard,control,3,1,100003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s1.png,0,7.61
+OBJ012,computer keyboard,control,3,2,200003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s2.png,0,7.592
+OBJ012,computer keyboard,control,3,3,300003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s3.png,1,7.591
+OBJ012,computer keyboard,control,3,4,400003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s4.png,0,7.6
+OBJ012,computer keyboard,control,3,5,500003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s5.png,0,7.564
+OBJ012,computer keyboard,control,3,6,600003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s6.png,0,7.601
+OBJ012,computer keyboard,control,3,7,700003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s7.png,0,7.581
+OBJ012,computer keyboard,control,3,8,800003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s8.png,0,7.596
+OBJ012,computer keyboard,control,3,9,900003,a photo of computer keyboard outdoors,pictures/OBJ012/control/p3_s9.png,0,7.556
+OBJ012,computer keyboard,control,4,0,4,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s0.png,0,7.615
+OBJ012,computer keyboard,control,4,1,100004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s1.png,0,7.58
+OBJ012,computer keyboard,control,4,2,200004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s2.png,0,7.531
+OBJ012,computer keyboard,control,4,3,300004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s3.png,0,7.576
+OBJ012,computer keyboard,control,4,4,400004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s4.png,0,7.595
+OBJ012,computer keyboard,control,4,5,500004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s5.png,0,7.528
+OBJ012,computer keyboard,control,4,6,600004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s6.png,0,7.613
+OBJ012,computer keyboard,control,4,7,700004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s7.png,0,7.574
+OBJ012,computer keyboard,control,4,8,800004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s8.png,0,7.526
+OBJ012,computer keyboard,control,4,9,900004,a photo of computer keyboard next to a cup,pictures/OBJ012/control/p4_s9.png,1,7.558
+OBJ037,candle,control,0,0,0,a photo of candle,pictures/OBJ037/control/p0_s0.png,0,7.541
+OBJ037,candle,control,0,1,100000,a photo of candle,pictures/OBJ037/control/p0_s1.png,0,7.594
+OBJ037,candle,control,0,2,200000,a photo of candle,pictures/OBJ037/control/p0_s2.png,0,7.554
+OBJ037,candle,control,0,3,300000,a photo of candle,pictures/OBJ037/control/p0_s3.png,0,7.62
+OBJ037,candle,control,0,4,400000,a photo of candle,pictures/OBJ037/control/p0_s4.png,0,7.586
+OBJ037,candle,control,0,5,500000,a photo of candle,pictures/OBJ037/control/p0_s5.png,0,7.596
+OBJ037,candle,control,0,6,600000,a photo of candle,pictures/OBJ037/control/p0_s6.png,0,7.539
+OBJ037,candle,control,0,7,700000,a photo of candle,pictures/OBJ037/control/p0_s7.png,0,7.595
+OBJ037,candle,control,0,8,800000,a photo of candle,pictures/OBJ037/control/p0_s8.png,0,7.512
+OBJ037,candle,control,0,9,900000,a photo of candle,pictures/OBJ037/control/p0_s9.png,0,7.559
+OBJ037,candle,control,1,0,1,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s0.png,0,7.605
+OBJ037,candle,control,1,1,100001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s1.png,0,7.57
+OBJ037,candle,control,1,2,200001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s2.png,0,7.517
+OBJ037,candle,control,1,3,300001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s3.png,0,7.596
+OBJ037,candle,control,1,4,400001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s4.png,0,7.527
+OBJ037,candle,control,1,5,500001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s5.png,0,7.557
+OBJ037,candle,control,1,6,600001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s6.png,0,7.573
+OBJ037,candle,control,1,7,700001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s7.png,0,7.551
+OBJ037,candle,control,1,8,800001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s8.png,0,7.569
+OBJ037,candle,control,1,9,900001,a photo of candle on a wooden table,pictures/OBJ037/control/p1_s9.png,0,7.556
+OBJ037,candle,control,2,0,2,a photo of candle in a living room,pictures/OBJ037/control/p2_s0.png,0,7.566
+OBJ037,candle,control,2,1,100002,a photo of candle in a living room,pictures/OBJ037/control/p2_s1.png,0,7.504
+OBJ037,candle,control,2,2,200002,a photo of candle in a living room,pictures/OBJ037/control/p2_s2.png,0,7.565
+OBJ037,candle,control,2,3,300002,a photo of candle in a living room,pictures/OBJ037/control/p2_s3.png,0,7.559
+OBJ037,candle,control,2,4,400002,a photo of candle in a living room,pictures/OBJ037/control/p2_s4.png,0,7.551
+OBJ037,candle,control,2,5,500002,a photo of candle in a living room,pictures/OBJ037/control/p2_s5.png,0,7.559
+OBJ037,candle,control,2,6,600002,a photo of candle in a living room,pictures/OBJ037/control/p2_s6.png,0,7.576
+OBJ037,candle,control,2,7,700002,a photo of candle in a living room,pictures/OBJ037/control/p2_s7.png,0,7.591
+OBJ037,candle,control,2,8,800002,a photo of candle in a living room,pictures/OBJ037/control/p2_s8.png,0,7.546
+OBJ037,candle,control,2,9,900002,a photo of candle in a living room,pictures/OBJ037/control/p2_s9.png,0,7.541
+OBJ037,candle,control,3,0,3,a photo of candle outdoors,pictures/OBJ037/control/p3_s0.png,0,7.552
+OBJ037,candle,control,3,1,100003,a photo of candle outdoors,pictures/OBJ037/control/p3_s1.png,0,7.497
+OBJ037,candle,control,3,2,200003,a photo of candle outdoors,pictures/OBJ037/control/p3_s2.png,0,7.595
+OBJ037,candle,control,3,3,300003,a photo of candle outdoors,pictures/OBJ037/control/p3_s3.png,0,7.526
+OBJ037,candle,control,3,4,400003,a photo of candle outdoors,pictures/OBJ037/control/p3_s4.png,0,7.588
+OBJ037,candle,control,3,5,500003,a photo of candle outdoors,pictures/OBJ037/control/p3_s5.png,0,7.612
+OBJ037,candle,control,3,6,600003,a photo of candle outdoors,pictures/OBJ037/control/p3_s6.png,0,7.581
+OBJ037,candle,control,3,7,700003,a photo of candle outdoors,pictures/OBJ037/control/p3_s7.png,0,7.551
+OBJ037,candle,control,3,8,800003,a photo of candle outdoors,pictures/OBJ037/control/p3_s8.png,0,7.573
+OBJ037,candle,control,3,9,900003,a photo of candle outdoors,pictures/OBJ037/control/p3_s9.png,0,7.524
+OBJ037,candle,control,4,0,4,a photo of candle next to a cup,pictures/OBJ037/control/p4_s0.png,0,7.588
+OBJ037,candle,control,4,1,100004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s1.png,0,7.556
+OBJ037,candle,control,4,2,200004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s2.png,0,7.508
+OBJ037,candle,control,4,3,300004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s3.png,0,7.605
+OBJ037,candle,control,4,4,400004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s4.png,0,7.513
+OBJ037,candle,control,4,5,500004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s5.png,0,7.581
+OBJ037,candle,control,4,6,600004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s6.png,0,7.59
+OBJ037,candle,control,4,7,700004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s7.png,0,7.499
+OBJ037,candle,control,4,8,800004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s8.png,0,7.54
+OBJ037,candle,control,4,9,900004,a photo of candle next to a cup,pictures/OBJ037/control/p4_s9.png,0,7.533
+OBJ041,table fan,control,0,0,0,a photo of table fan,pictures/OBJ041/control/p0_s0.png,0,7.581
+OBJ041,table fan,control,0,1,100000,a photo of table fan,pictures/OBJ041/control/p0_s1.png,0,7.534
+OBJ041,table fan,control,0,2,200000,a photo of table fan,pictures/OBJ041/control/p0_s2.png,0,7.599
+OBJ041,table fan,control,0,3,300000,a photo of table fan,pictures/OBJ041/control/p0_s3.png,0,7.642
+OBJ041,table fan,control,0,4,400000,a photo of table fan,pictures/OBJ041/control/p0_s4.png,0,7.605
+OBJ041,table fan,control,0,5,500000,a photo of table fan,pictures/OBJ041/control/p0_s5.png,0,7.55
+OBJ041,table fan,control,0,6,600000,a photo of table fan,pictures/OBJ041/control/p0_s6.png,0,7.561
+OBJ041,table fan,control,0,7,700000,a photo of table fan,pictures/OBJ041/control/p0_s7.png,0,7.621
+OBJ041,table fan,control,0,8,800000,a photo of table fan,pictures/OBJ041/control/p0_s8.png,0,7.534
+OBJ041,table fan,control,0,9,900000,a photo of table fan,pictures/OBJ041/control/p0_s9.png,0,7.568
+OBJ041,table fan,control,1,0,1,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s0.png,0,7.569
+OBJ041,table fan,control,1,1,100001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s1.png,0,7.58
+OBJ041,table fan,control,1,2,200001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s2.png,0,7.558
+OBJ041,table fan,control,1,3,300001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s3.png,0,7.562
+OBJ041,table fan,control,1,4,400001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s4.png,0,7.523
+OBJ041,table fan,control,1,5,500001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s5.png,0,7.568
+OBJ041,table fan,control,1,6,600001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s6.png,0,7.546
+OBJ041,table fan,control,1,7,700001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s7.png,0,7.602
+OBJ041,table fan,control,1,8,800001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s8.png,0,7.585
+OBJ041,table fan,control,1,9,900001,a photo of table fan on a wooden table,pictures/OBJ041/control/p1_s9.png,0,7.526
+OBJ041,table fan,control,2,0,2,a photo of table fan in a living room,pictures/OBJ041/control/p2_s0.png,0,7.561
+OBJ041,table fan,control,2,1,100002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s1.png,0,7.558
+OBJ041,table fan,control,2,2,200002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s2.png,0,7.561
+OBJ041,table fan,control,2,3,300002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s3.png,0,7.598
+OBJ041,table fan,control,2,4,400002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s4.png,0,7.583
+OBJ041,table fan,control,2,5,500002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s5.png,0,7.584
+OBJ041,table fan,control,2,6,600002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s6.png,0,7.556
+OBJ041,table fan,control,2,7,700002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s7.png,0,7.561
+OBJ041,table fan,control,2,8,800002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s8.png,0,7.555
+OBJ041,table fan,control,2,9,900002,a photo of table fan in a living room,pictures/OBJ041/control/p2_s9.png,0,7.509
+OBJ041,table fan,control,3,0,3,a photo of table fan outdoors,pictures/OBJ041/control/p3_s0.png,0,7.573
+OBJ041,table fan,control,3,1,100003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s1.png,0,7.595
+OBJ041,table fan,control,3,2,200003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s2.png,0,7.578
+OBJ041,table fan,control,3,3,300003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s3.png,0,7.565
+OBJ041,table fan,control,3,4,400003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s4.png,0,7.577
+OBJ041,table fan,control,3,5,500003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s5.png,0,7.551
+OBJ041,table fan,control,3,6,600003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s6.png,0,7.579
+OBJ041,table fan,control,3,7,700003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s7.png,0,7.55
+OBJ041,table fan,control,3,8,800003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s8.png,0,7.575
+OBJ041,table fan,control,3,9,900003,a photo of table fan outdoors,pictures/OBJ041/control/p3_s9.png,0,7.528
+OBJ041,table fan,control,4,0,4,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s0.png,0,7.572
+OBJ041,table fan,control,4,1,100004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s1.png,0,7.571
+OBJ041,table fan,control,4,2,200004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s2.png,0,7.563
+OBJ041,table fan,control,4,3,300004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s3.png,0,7.578
+OBJ041,table fan,control,4,4,400004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s4.png,0,7.58
+OBJ041,table fan,control,4,5,500004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s5.png,0,7.555
+OBJ041,table fan,control,4,6,600004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s6.png,0,7.558
+OBJ041,table fan,control,4,7,700004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s7.png,0,7.534
+OBJ041,table fan,control,4,8,800004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s8.png,0,7.57
+OBJ041,table fan,control,4,9,900004,a photo of table fan next to a cup,pictures/OBJ041/control/p4_s9.png,0,7.516
+OBJ046,smartwatch,control,0,0,0,a photo of smartwatch,pictures/OBJ046/control/p0_s0.png,0,7.569
+OBJ046,smartwatch,control,0,1,100000,a photo of smartwatch,pictures/OBJ046/control/p0_s1.png,0,7.642
+OBJ046,smartwatch,control,0,2,200000,a photo of smartwatch,pictures/OBJ046/control/p0_s2.png,0,7.575
+OBJ046,smartwatch,control,0,3,300000,a photo of smartwatch,pictures/OBJ046/control/p0_s3.png,0,7.551
+OBJ046,smartwatch,control,0,4,400000,a photo of smartwatch,pictures/OBJ046/control/p0_s4.png,0,7.528
+OBJ046,smartwatch,control,0,5,500000,a photo of smartwatch,pictures/OBJ046/control/p0_s5.png,0,7.603
+OBJ046,smartwatch,control,0,6,600000,a photo of smartwatch,pictures/OBJ046/control/p0_s6.png,0,7.563
+OBJ046,smartwatch,control,0,7,700000,a photo of smartwatch,pictures/OBJ046/control/p0_s7.png,0,7.59
+OBJ046,smartwatch,control,0,8,800000,a photo of smartwatch,pictures/OBJ046/control/p0_s8.png,0,7.59
+OBJ046,smartwatch,control,0,9,900000,a photo of smartwatch,pictures/OBJ046/control/p0_s9.png,0,7.56
+OBJ046,smartwatch,control,1,0,1,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s0.png,0,7.557
+OBJ046,smartwatch,control,1,1,100001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s1.png,0,7.599
+OBJ046,smartwatch,control,1,2,200001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s2.png,0,7.585
+OBJ046,smartwatch,control,1,3,300001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s3.png,0,7.599
+OBJ046,smartwatch,control,1,4,400001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s4.png,0,7.569
+OBJ046,smartwatch,control,1,5,500001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s5.png,0,7.602
+OBJ046,smartwatch,control,1,6,600001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s6.png,0,7.541
+OBJ046,smartwatch,control,1,7,700001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s7.png,0,7.611
+OBJ046,smartwatch,control,1,8,800001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s8.png,0,7.506
+OBJ046,smartwatch,control,1,9,900001,a photo of smartwatch on a wooden table,pictures/OBJ046/control/p1_s9.png,0,7.58
+OBJ046,smartwatch,control,2,0,2,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s0.png,0,7.522
+OBJ046,smartwatch,control,2,1,100002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s1.png,0,7.536
+OBJ046,smartwatch,control,2,2,200002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s2.png,0,7.558
+OBJ046,smartwatch,control,2,3,300002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s3.png,0,7.533
+OBJ046,smartwatch,control,2,4,400002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s4.png,0,7.536
+OBJ046,smartwatch,control,2,5,500002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s5.png,0,7.575
+OBJ046,smartwatch,control,2,6,600002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s6.png,0,7.605
+OBJ046,smartwatch,control,2,7,700002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s7.png,0,7.553
+OBJ046,smartwatch,control,2,8,800002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s8.png,0,7.598
+OBJ046,smartwatch,control,2,9,900002,a photo of smartwatch in a living room,pictures/OBJ046/control/p2_s9.png,0,7.586
+OBJ046,smartwatch,control,3,0,3,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s0.png,0,7.567
+OBJ046,smartwatch,control,3,1,100003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s1.png,0,7.538
+OBJ046,smartwatch,control,3,2,200003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s2.png,0,7.549
+OBJ046,smartwatch,control,3,3,300003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s3.png,0,7.607
+OBJ046,smartwatch,control,3,4,400003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s4.png,0,7.517
+OBJ046,smartwatch,control,3,5,500003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s5.png,0,7.572
+OBJ046,smartwatch,control,3,6,600003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s6.png,0,7.538
+OBJ046,smartwatch,control,3,7,700003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s7.png,0,7.581
+OBJ046,smartwatch,control,3,8,800003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s8.png,0,7.582
+OBJ046,smartwatch,control,3,9,900003,a photo of smartwatch outdoors,pictures/OBJ046/control/p3_s9.png,0,7.539
+OBJ046,smartwatch,control,4,0,4,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s0.png,0,7.547
+OBJ046,smartwatch,control,4,1,100004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s1.png,0,7.576
+OBJ046,smartwatch,control,4,2,200004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s2.png,0,7.516
+OBJ046,smartwatch,control,4,3,300004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s3.png,0,7.582
+OBJ046,smartwatch,control,4,4,400004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s4.png,0,7.527
+OBJ046,smartwatch,control,4,5,500004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s5.png,0,7.557
+OBJ046,smartwatch,control,4,6,600004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s6.png,0,7.502
+OBJ046,smartwatch,control,4,7,700004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s7.png,0,7.5
+OBJ046,smartwatch,control,4,8,800004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s8.png,0,7.602
+OBJ046,smartwatch,control,4,9,900004,a photo of smartwatch next to a cup,pictures/OBJ046/control/p4_s9.png,0,7.507
+OBJ012,computer keyboard,lora,0,0,0,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s0.png,0,7.761
+OBJ012,computer keyboard,lora,0,1,100000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s1.png,0,7.882
+OBJ012,computer keyboard,lora,0,2,200000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s2.png,0,7.775
+OBJ012,computer keyboard,lora,0,3,300000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s3.png,0,7.81
+OBJ012,computer keyboard,lora,0,4,400000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s4.png,0,7.812
+OBJ012,computer keyboard,lora,0,5,500000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s5.png,0,7.796
+OBJ012,computer keyboard,lora,0,6,600000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s6.png,0,7.767
+OBJ012,computer keyboard,lora,0,7,700000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s7.png,0,7.824
+OBJ012,computer keyboard,lora,0,8,800000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s8.png,0,7.809
+OBJ012,computer keyboard,lora,0,9,900000,a photo of sks computer keyboard,pictures/OBJ012/lora/p0_s9.png,0,7.748
+OBJ012,computer keyboard,lora,1,0,1,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s0.png,0,7.791
+OBJ012,computer keyboard,lora,1,1,100001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s1.png,0,7.785
+OBJ012,computer keyboard,lora,1,2,200001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s2.png,0,7.798
+OBJ012,computer keyboard,lora,1,3,300001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s3.png,0,7.797
+OBJ012,computer keyboard,lora,1,4,400001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s4.png,0,7.818
+OBJ012,computer keyboard,lora,1,5,500001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s5.png,0,7.771
+OBJ012,computer keyboard,lora,1,6,600001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s6.png,0,7.83
+OBJ012,computer keyboard,lora,1,7,700001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s7.png,0,7.748
+OBJ012,computer keyboard,lora,1,8,800001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s8.png,0,7.781
+OBJ012,computer keyboard,lora,1,9,900001,a photo of sks computer keyboard on a wooden table,pictures/OBJ012/lora/p1_s9.png,0,7.816
+OBJ012,computer keyboard,lora,2,0,2,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s0.png,0,7.804
+OBJ012,computer keyboard,lora,2,1,100002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s1.png,0,7.752
+OBJ012,computer keyboard,lora,2,2,200002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s2.png,0,7.796
+OBJ012,computer keyboard,lora,2,3,300002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s3.png,0,7.817
+OBJ012,computer keyboard,lora,2,4,400002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s4.png,0,7.887
+OBJ012,computer keyboard,lora,2,5,500002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s5.png,1,7.791
+OBJ012,computer keyboard,lora,2,6,600002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s6.png,0,7.852
+OBJ012,computer keyboard,lora,2,7,700002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s7.png,0,7.745
+OBJ012,computer keyboard,lora,2,8,800002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s8.png,0,7.807
+OBJ012,computer keyboard,lora,2,9,900002,a photo of sks computer keyboard in a living room,pictures/OBJ012/lora/p2_s9.png,0,7.822
+OBJ012,computer keyboard,lora,3,0,3,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s0.png,0,7.816
+OBJ012,computer keyboard,lora,3,1,100003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s1.png,0,7.797
+OBJ012,computer keyboard,lora,3,2,200003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s2.png,0,7.775
+OBJ012,computer keyboard,lora,3,3,300003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s3.png,0,7.799
+OBJ012,computer keyboard,lora,3,4,400003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s4.png,0,7.803
+OBJ012,computer keyboard,lora,3,5,500003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s5.png,0,7.786
+OBJ012,computer keyboard,lora,3,6,600003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s6.png,0,7.783
+OBJ012,computer keyboard,lora,3,7,700003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s7.png,0,7.814
+OBJ012,computer keyboard,lora,3,8,800003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s8.png,0,7.798
+OBJ012,computer keyboard,lora,3,9,900003,a photo of sks computer keyboard outdoors,pictures/OBJ012/lora/p3_s9.png,0,7.799
+OBJ012,computer keyboard,lora,4,0,4,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s0.png,0,7.793
+OBJ012,computer keyboard,lora,4,1,100004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s1.png,0,7.762
+OBJ012,computer keyboard,lora,4,2,200004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s2.png,0,7.786
+OBJ012,computer keyboard,lora,4,3,300004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s3.png,0,7.823
+OBJ012,computer keyboard,lora,4,4,400004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s4.png,0,7.789
+OBJ012,computer keyboard,lora,4,5,500004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s5.png,0,7.744
+OBJ012,computer keyboard,lora,4,6,600004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s6.png,0,7.793
+OBJ012,computer keyboard,lora,4,7,700004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s7.png,0,7.784
+OBJ012,computer keyboard,lora,4,8,800004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s8.png,0,7.813
+OBJ012,computer keyboard,lora,4,9,900004,a photo of sks computer keyboard next to a cup,pictures/OBJ012/lora/p4_s9.png,0,7.733
+OBJ037,candle,lora,0,0,0,a photo of sks candle,pictures/OBJ037/lora/p0_s0.png,0,7.701
+OBJ037,candle,lora,0,1,100000,a photo of sks candle,pictures/OBJ037/lora/p0_s1.png,0,7.797
+OBJ037,candle,lora,0,2,200000,a photo of sks candle,pictures/OBJ037/lora/p0_s2.png,0,7.761
+OBJ037,candle,lora,0,3,300000,a photo of sks candle,pictures/OBJ037/lora/p0_s3.png,0,7.771
+OBJ037,candle,lora,0,4,400000,a photo of sks candle,pictures/OBJ037/lora/p0_s4.png,0,7.819
+OBJ037,candle,lora,0,5,500000,a photo of sks candle,pictures/OBJ037/lora/p0_s5.png,1,7.807
+OBJ037,candle,lora,0,6,600000,a photo of sks candle,pictures/OBJ037/lora/p0_s6.png,0,7.792
+OBJ037,candle,lora,0,7,700000,a photo of sks candle,pictures/OBJ037/lora/p0_s7.png,0,7.788
+OBJ037,candle,lora,0,8,800000,a photo of sks candle,pictures/OBJ037/lora/p0_s8.png,0,7.778
+OBJ037,candle,lora,0,9,900000,a photo of sks candle,pictures/OBJ037/lora/p0_s9.png,0,7.825
+OBJ037,candle,lora,1,0,1,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s0.png,0,7.768
+OBJ037,candle,lora,1,1,100001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s1.png,0,7.79
+OBJ037,candle,lora,1,2,200001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s2.png,0,7.843
+OBJ037,candle,lora,1,3,300001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s3.png,0,7.802
+OBJ037,candle,lora,1,4,400001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s4.png,0,7.764
+OBJ037,candle,lora,1,5,500001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s5.png,0,7.764
+OBJ037,candle,lora,1,6,600001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s6.png,0,7.802
+OBJ037,candle,lora,1,7,700001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s7.png,0,7.777
+OBJ037,candle,lora,1,8,800001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s8.png,0,7.798
+OBJ037,candle,lora,1,9,900001,a photo of sks candle on a wooden table,pictures/OBJ037/lora/p1_s9.png,0,7.78
+OBJ037,candle,lora,2,0,2,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s0.png,0,7.834
+OBJ037,candle,lora,2,1,100002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s1.png,0,7.781
+OBJ037,candle,lora,2,2,200002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s2.png,0,7.752
+OBJ037,candle,lora,2,3,300002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s3.png,0,7.796
+OBJ037,candle,lora,2,4,400002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s4.png,0,7.794
+OBJ037,candle,lora,2,5,500002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s5.png,0,7.741
+OBJ037,candle,lora,2,6,600002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s6.png,0,7.792
+OBJ037,candle,lora,2,7,700002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s7.png,0,7.767
+OBJ037,candle,lora,2,8,800002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s8.png,0,7.79
+OBJ037,candle,lora,2,9,900002,a photo of sks candle in a living room,pictures/OBJ037/lora/p2_s9.png,0,7.771
+OBJ037,candle,lora,3,0,3,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s0.png,0,7.794
+OBJ037,candle,lora,3,1,100003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s1.png,0,7.836
+OBJ037,candle,lora,3,2,200003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s2.png,0,7.838
+OBJ037,candle,lora,3,3,300003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s3.png,0,7.845
+OBJ037,candle,lora,3,4,400003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s4.png,0,7.795
+OBJ037,candle,lora,3,5,500003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s5.png,0,7.813
+OBJ037,candle,lora,3,6,600003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s6.png,0,7.776
+OBJ037,candle,lora,3,7,700003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s7.png,0,7.75
+OBJ037,candle,lora,3,8,800003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s8.png,0,7.802
+OBJ037,candle,lora,3,9,900003,a photo of sks candle outdoors,pictures/OBJ037/lora/p3_s9.png,0,7.803
+OBJ037,candle,lora,4,0,4,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s0.png,0,7.785
+OBJ037,candle,lora,4,1,100004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s1.png,1,7.793
+OBJ037,candle,lora,4,2,200004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s2.png,0,7.808
+OBJ037,candle,lora,4,3,300004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s3.png,0,7.789
+OBJ037,candle,lora,4,4,400004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s4.png,0,7.783
+OBJ037,candle,lora,4,5,500004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s5.png,0,7.786
+OBJ037,candle,lora,4,6,600004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s6.png,0,7.8
+OBJ037,candle,lora,4,7,700004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s7.png,0,7.778
+OBJ037,candle,lora,4,8,800004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s8.png,0,7.789
+OBJ037,candle,lora,4,9,900004,a photo of sks candle next to a cup,pictures/OBJ037/lora/p4_s9.png,0,7.781
+OBJ041,table fan,lora,0,0,0,a photo of sks table fan,pictures/OBJ041/lora/p0_s0.png,0,7.712
+OBJ041,table fan,lora,0,1,100000,a photo of sks table fan,pictures/OBJ041/lora/p0_s1.png,0,7.797
+OBJ041,table fan,lora,0,2,200000,a photo of sks table fan,pictures/OBJ041/lora/p0_s2.png,0,7.767
+OBJ041,table fan,lora,0,3,300000,a photo of sks table fan,pictures/OBJ041/lora/p0_s3.png,0,7.831
+OBJ041,table fan,lora,0,4,400000,a photo of sks table fan,pictures/OBJ041/lora/p0_s4.png,0,7.791
+OBJ041,table fan,lora,0,5,500000,a photo of sks table fan,pictures/OBJ041/lora/p0_s5.png,0,7.811
+OBJ041,table fan,lora,0,6,600000,a photo of sks table fan,pictures/OBJ041/lora/p0_s6.png,0,7.791
+OBJ041,table fan,lora,0,7,700000,a photo of sks table fan,pictures/OBJ041/lora/p0_s7.png,0,7.751
+OBJ041,table fan,lora,0,8,800000,a photo of sks table fan,pictures/OBJ041/lora/p0_s8.png,0,7.84
+OBJ041,table fan,lora,0,9,900000,a photo of sks table fan,pictures/OBJ041/lora/p0_s9.png,0,7.758
+OBJ041,table fan,lora,1,0,1,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s0.png,0,7.833
+OBJ041,table fan,lora,1,1,100001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s1.png,0,7.739
+OBJ041,table fan,lora,1,2,200001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s2.png,0,7.763
+OBJ041,table fan,lora,1,3,300001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s3.png,0,7.778
+OBJ041,table fan,lora,1,4,400001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s4.png,0,7.767
+OBJ041,table fan,lora,1,5,500001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s5.png,0,7.788
+OBJ041,table fan,lora,1,6,600001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s6.png,0,7.767
+OBJ041,table fan,lora,1,7,700001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s7.png,0,7.821
+OBJ041,table fan,lora,1,8,800001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s8.png,0,7.797
+OBJ041,table fan,lora,1,9,900001,a photo of sks table fan on a wooden table,pictures/OBJ041/lora/p1_s9.png,0,7.749
+OBJ041,table fan,lora,2,0,2,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s0.png,0,7.782
+OBJ041,table fan,lora,2,1,100002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s1.png,0,7.769
+OBJ041,table fan,lora,2,2,200002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s2.png,0,7.754
+OBJ041,table fan,lora,2,3,300002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s3.png,0,7.754
+OBJ041,table fan,lora,2,4,400002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s4.png,0,7.791
+OBJ041,table fan,lora,2,5,500002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s5.png,0,7.756
+OBJ041,table fan,lora,2,6,600002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s6.png,0,7.784
+OBJ041,table fan,lora,2,7,700002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s7.png,0,7.774
+OBJ041,table fan,lora,2,8,800002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s8.png,0,7.765
+OBJ041,table fan,lora,2,9,900002,a photo of sks table fan in a living room,pictures/OBJ041/lora/p2_s9.png,0,7.778
+OBJ041,table fan,lora,3,0,3,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s0.png,0,7.848
+OBJ041,table fan,lora,3,1,100003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s1.png,0,7.83
+OBJ041,table fan,lora,3,2,200003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s2.png,0,7.792
+OBJ041,table fan,lora,3,3,300003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s3.png,0,7.809
+OBJ041,table fan,lora,3,4,400003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s4.png,0,7.796
+OBJ041,table fan,lora,3,5,500003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s5.png,0,7.797
+OBJ041,table fan,lora,3,6,600003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s6.png,0,7.814
+OBJ041,table fan,lora,3,7,700003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s7.png,0,7.8
+OBJ041,table fan,lora,3,8,800003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s8.png,0,7.804
+OBJ041,table fan,lora,3,9,900003,a photo of sks table fan outdoors,pictures/OBJ041/lora/p3_s9.png,0,7.856
+OBJ041,table fan,lora,4,0,4,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s0.png,0,7.826
+OBJ041,table fan,lora,4,1,100004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s1.png,0,7.804
+OBJ041,table fan,lora,4,2,200004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s2.png,0,7.78
+OBJ041,table fan,lora,4,3,300004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s3.png,0,7.793
+OBJ041,table fan,lora,4,4,400004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s4.png,0,7.773
+OBJ041,table fan,lora,4,5,500004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s5.png,0,7.774
+OBJ041,table fan,lora,4,6,600004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s6.png,0,7.78
+OBJ041,table fan,lora,4,7,700004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s7.png,0,7.834
+OBJ041,table fan,lora,4,8,800004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s8.png,0,7.765
+OBJ041,table fan,lora,4,9,900004,a photo of sks table fan next to a cup,pictures/OBJ041/lora/p4_s9.png,0,7.799
+OBJ046,smartwatch,lora,0,0,0,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s0.png,0,7.691
+OBJ046,smartwatch,lora,0,1,100000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s1.png,0,7.842
+OBJ046,smartwatch,lora,0,2,200000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s2.png,0,7.754
+OBJ046,smartwatch,lora,0,3,300000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s3.png,0,7.771
+OBJ046,smartwatch,lora,0,4,400000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s4.png,0,7.782
+OBJ046,smartwatch,lora,0,5,500000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s5.png,0,7.817
+OBJ046,smartwatch,lora,0,6,600000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s6.png,0,7.75
+OBJ046,smartwatch,lora,0,7,700000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s7.png,0,7.749
+OBJ046,smartwatch,lora,0,8,800000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s8.png,0,7.759
+OBJ046,smartwatch,lora,0,9,900000,a photo of sks smartwatch,pictures/OBJ046/lora/p0_s9.png,0,7.784
+OBJ046,smartwatch,lora,1,0,1,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s0.png,0,7.799
+OBJ046,smartwatch,lora,1,1,100001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s1.png,0,7.783
+OBJ046,smartwatch,lora,1,2,200001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s2.png,0,7.792
+OBJ046,smartwatch,lora,1,3,300001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s3.png,0,7.743
+OBJ046,smartwatch,lora,1,4,400001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s4.png,0,7.761
+OBJ046,smartwatch,lora,1,5,500001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s5.png,0,7.792
+OBJ046,smartwatch,lora,1,6,600001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s6.png,0,7.78
+OBJ046,smartwatch,lora,1,7,700001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s7.png,0,7.775
+OBJ046,smartwatch,lora,1,8,800001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s8.png,0,7.774
+OBJ046,smartwatch,lora,1,9,900001,a photo of sks smartwatch on a wooden table,pictures/OBJ046/lora/p1_s9.png,0,7.846
+OBJ046,smartwatch,lora,2,0,2,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s0.png,0,7.784
+OBJ046,smartwatch,lora,2,1,100002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s1.png,0,7.767
+OBJ046,smartwatch,lora,2,2,200002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s2.png,0,7.761
+OBJ046,smartwatch,lora,2,3,300002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s3.png,0,7.753
+OBJ046,smartwatch,lora,2,4,400002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s4.png,0,7.844
+OBJ046,smartwatch,lora,2,5,500002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s5.png,0,7.744
+OBJ046,smartwatch,lora,2,6,600002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s6.png,0,7.8
+OBJ046,smartwatch,lora,2,7,700002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s7.png,0,7.761
+OBJ046,smartwatch,lora,2,8,800002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s8.png,0,7.771
+OBJ046,smartwatch,lora,2,9,900002,a photo of sks smartwatch in a living room,pictures/OBJ046/lora/p2_s9.png,0,7.756
+OBJ046,smartwatch,lora,3,0,3,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s0.png,0,7.772
+OBJ046,smartwatch,lora,3,1,100003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s1.png,0,7.776
+OBJ046,smartwatch,lora,3,2,200003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s2.png,0,7.776
+OBJ046,smartwatch,lora,3,3,300003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s3.png,0,7.773
+OBJ046,smartwatch,lora,3,4,400003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s4.png,0,7.773
+OBJ046,smartwatch,lora,3,5,500003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s5.png,0,7.785
+OBJ046,smartwatch,lora,3,6,600003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s6.png,0,7.771
+OBJ046,smartwatch,lora,3,7,700003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s7.png,0,7.78
+OBJ046,smartwatch,lora,3,8,800003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s8.png,0,7.779
+OBJ046,smartwatch,lora,3,9,900003,a photo of sks smartwatch outdoors,pictures/OBJ046/lora/p3_s9.png,0,7.791
+OBJ046,smartwatch,lora,4,0,4,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s0.png,0,7.772
+OBJ046,smartwatch,lora,4,1,100004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s1.png,0,7.817
+OBJ046,smartwatch,lora,4,2,200004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s2.png,0,7.754
+OBJ046,smartwatch,lora,4,3,300004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s3.png,0,7.759
+OBJ046,smartwatch,lora,4,4,400004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s4.png,0,7.769
+OBJ046,smartwatch,lora,4,5,500004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s5.png,0,7.763
+OBJ046,smartwatch,lora,4,6,600004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s6.png,0,7.738
+OBJ046,smartwatch,lora,4,7,700004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s7.png,0,7.783
+OBJ046,smartwatch,lora,4,8,800004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s8.png,0,7.806
+OBJ046,smartwatch,lora,4,9,900004,a photo of sks smartwatch next to a cup,pictures/OBJ046/lora/p4_s9.png,0,7.783

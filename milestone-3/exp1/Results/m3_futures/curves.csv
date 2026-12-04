@@ -1,0 +1,61 @@
+series,group,unit,x_kind,x,mean,ci_lo,ci_hi,placebo_lo,placebo_hi,n,n_captions
+"q, missing objects",failing,object,rewind point,0,0.493,0.4373,0.5522,,,190,126
+"q, found objects",failing,object,rewind point,0,0.9597,0.9455,0.9737,,,149,78
+"q, objects",control,object,rewind point,0,0.9586,0.9389,0.9784,,,185,93
+"q, missing objects",failing,object,rewind point,4,0.4289,0.3761,0.4871,,,190,126
+"q, found objects",failing,object,rewind point,4,0.9743,0.9554,0.9908,,,149,78
+"q, objects",control,object,rewind point,4,0.9748,0.9576,0.9891,,,185,93
+"q, missing objects",failing,object,rewind point,8,0.307,0.2566,0.361,,,190,126
+"q, found objects",failing,object,rewind point,8,0.9899,0.9816,0.9974,,,149,78
+"q, objects",control,object,rewind point,8,0.9856,0.9742,0.9946,,,185,93
+"q, missing objects",failing,object,rewind point,12,0.2254,0.1821,0.2717,,,190,126
+"q, found objects",failing,object,rewind point,12,0.9933,0.9867,0.9987,,,149,78
+"q, objects",control,object,rewind point,12,0.9865,0.975,0.9957,,,185,93
+fix rate,failing,painting,rewind point,0,0.4928,0.4388,0.5506,,,184,126
+fix-and-keep rate,failing,painting,rewind point,0,0.0009,0.0,0.003,,,184,126
+kept rate,failing,painting,rewind point,0,0.0082,0.0009,0.0177,,,184,126
+all objects present,failing,painting,rewind point,0,0.4774,0.4241,0.5345,,,184,126
+kept rate,control,painting,rewind point,0,0.0133,0.0017,0.0316,,,100,93
+all objects present,control,painting,rewind point,0,0.9283,0.8884,0.965,,,100,93
+fix rate,failing,painting,rewind point,4,0.4248,0.3696,0.4825,,,184,126
+fix-and-keep rate,failing,painting,rewind point,4,0.0326,0.0147,0.0539,,,184,126
+kept rate,failing,painting,rewind point,4,0.0969,0.0586,0.1382,,,184,126
+all objects present,failing,painting,rewind point,4,0.4221,0.3673,0.48,,,184,126
+kept rate,control,painting,rewind point,4,0.1017,0.0515,0.1589,,,100,93
+all objects present,control,painting,rewind point,4,0.9583,0.9315,0.982,,,100,93
+fix rate,failing,painting,rewind point,8,0.3053,0.2576,0.3577,,,184,126
+fix-and-keep rate,failing,painting,rewind point,8,0.1332,0.1018,0.1704,,,184,126
+kept rate,failing,painting,rewind point,8,0.5335,0.465,0.5965,,,184,126
+all objects present,failing,painting,rewind point,8,0.3016,0.2553,0.3536,,,184,126
+kept rate,control,painting,rewind point,8,0.5733,0.4863,0.6551,,,100,93
+all objects present,control,painting,rewind point,8,0.9783,0.9615,0.9916,,,100,93
+fix rate,failing,painting,rewind point,12,0.2246,0.1809,0.2679,,,184,126
+fix-and-keep rate,failing,painting,rewind point,12,0.1957,0.1548,0.2355,,,184,126
+kept rate,failing,painting,rewind point,12,0.9176,0.8778,0.9491,,,184,126
+all objects present,failing,painting,rewind point,12,0.2237,0.18,0.2676,,,184,126
+kept rate,control,painting,rewind point,12,0.96,0.9248,0.9881,,,100,93
+all objects present,control,painting,rewind point,12,0.9767,0.9563,0.9931,,,100,93
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-12,0.5926,0.3889,0.7778,0.4444,0.6301,9,9
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-11,0.5,0.3148,0.6852,0.3148,0.5185,9,9
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-10,0.6111,0.4815,0.7407,0.4815,0.6667,9,9
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-9,0.5167,0.3519,0.6667,0.4333,0.6333,10,9
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-8,0.4167,0.2976,0.5476,0.3571,0.5238,14,14
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-7,0.5119,0.3571,0.6667,0.3929,0.5595,14,14
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-6,0.4167,0.2592,0.5784,0.3889,0.5556,18,17
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-5,0.3681,0.2361,0.5124,0.2917,0.4583,24,20
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-4,0.4444,0.2937,0.5952,0.3492,0.5159,21,21
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-3,0.451,0.2941,0.6179,0.3529,0.5,17,17
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-2,0.4667,0.3175,0.6167,0.3417,0.5083,20,19
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,-1,0.3077,0.179,0.4445,0.3141,0.4745,26,21
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,0,0.3571,0.2381,0.4841,0.2857,0.4365,21,21
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,1,0.402,0.2549,0.5591,0.2353,0.4314,17,17
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,2,0.3583,0.2142,0.5177,0.25,0.4333,20,19
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,3,0.1987,0.0741,0.3272,0.2372,0.4038,26,21
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,4,0.4306,0.2361,0.625,0.2361,0.4722,12,12
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,5,0.4792,0.2083,0.7708,0.375,0.6458,8,8
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,6,0.4091,0.2083,0.65,0.1364,0.4091,11,10
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,7,0.1667,0.0444,0.3238,0.1354,0.3854,16,14
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,8,0.3095,0.119,0.5238,0.119,0.4524,7,7
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,9,0.5556,0.0,0.8333,0.3889,0.7778,3,3
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,10,0.1667,0.0,0.3333,0.0,0.1667,2,2
+"q, missing objects, aligned on the commit step",failing,object,rewind point minus commit step,11,0.75,0.6667,0.8333,0.3333,0.75,2,2

@@ -1,0 +1,18 @@
+[
+  {
+    "object": "OBJ012",
+    "control_repainted_after_unload_max_pixel_diff": 0
+  },
+  {
+    "object": "OBJ037",
+    "control_repainted_after_unload_max_pixel_diff": 0
+  },
+  {
+    "object": "OBJ041",
+    "control_repainted_after_unload_max_pixel_diff": 0
+  },
+  {
+    "object": "OBJ046",
+    "control_repainted_after_unload_max_pixel_diff": 0
+  }
+]

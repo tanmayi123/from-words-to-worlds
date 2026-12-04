@@ -1,0 +1,186 @@
+{
+ "m2_rule": {
+  "judge": "M2 rule (Faster R-CNN v2 at 0.5 or OWL-ViT at 0.1)",
+  "H1": {
+   "q0": 0.493,
+   "q4": 0.4289,
+   "q8": 0.307,
+   "q12": 0.2254,
+   "drop": 0.2675,
+   "ci": [
+    0.2171,
+    0.3192
+   ],
+   "p": 0.0,
+   "n_objects": 190
+  },
+  "found_failing_q": [
+   0.9597,
+   0.9743,
+   0.9899,
+   0.9933
+  ],
+  "control_q": [
+   0.9586,
+   0.9748,
+   0.9856,
+   0.9865
+  ],
+  "H3a": {
+   "fix_keep_0": 0.0009,
+   "fix_keep_8": 0.1332,
+   "diff": 0.1322,
+   "ci": [
+    0.1002,
+    0.1696
+   ],
+   "p": 0.0
+  },
+  "H3b": {
+   "fix_0": 0.4928,
+   "fix_8": 0.3053,
+   "ratio": 0.6195,
+   "ci": [
+    0.5394,
+    0.7007
+   ],
+   "bar": 0.6,
+   "p": 0.325
+  },
+  "H3_p": 0.325,
+  "H4": {
+   "q12": 0.9865,
+   "ci": [
+    0.975,
+    0.9957
+   ],
+   "n_objects": 185
+  },
+  "n_failing_paintings": 184,
+  "by_rewind_point": [
+   {
+    "at": 0,
+    "fix": 0.4928,
+    "fix_keep": 0.0009,
+    "kept": 0.0082,
+    "any_of_six_fix_keep": 0.0054
+   },
+   {
+    "at": 4,
+    "fix": 0.4248,
+    "fix_keep": 0.0326,
+    "kept": 0.0969,
+    "any_of_six_fix_keep": 0.0815
+   },
+   {
+    "at": 8,
+    "fix": 0.3053,
+    "fix_keep": 0.1332,
+    "kept": 0.5335,
+    "any_of_six_fix_keep": 0.3641
+   },
+   {
+    "at": 12,
+    "fix": 0.2246,
+    "fix_keep": 0.1957,
+    "kept": 0.9176,
+    "any_of_six_fix_keep": 0.4457
+   }
+  ]
+ },
+ "vqascore": {
+  "judge": "VQAScore (CLIP-FlanT5-XL), present at 0.5",
+  "H1": {
+   "q0": 0.5509,
+   "q4": 0.4807,
+   "q8": 0.3781,
+   "q12": 0.3298,
+   "drop": 0.2211,
+   "ci": [
+    0.1772,
+    0.2661
+   ],
+   "p": 0.0,
+   "n_objects": 190
+  },
+  "found_failing_q": [
+   0.9575,
+   0.9664,
+   0.9732,
+   0.9877
+  ],
+  "control_q": [
+   0.955,
+   0.9667,
+   0.9775,
+   0.9757
+  ],
+  "H3a": {
+   "fix_keep_0": 0.0018,
+   "fix_keep_8": 0.1748,
+   "diff": 0.173,
+   "ci": [
+    0.1354,
+    0.2168
+   ],
+   "p": 0.0
+  },
+  "H3b": {
+   "fix_0": 0.5525,
+   "fix_8": 0.3768,
+   "ratio": 0.682,
+   "ci": [
+    0.6147,
+    0.7517
+   ],
+   "bar": 0.6,
+   "p": 0.007
+  },
+  "H3_p": 0.007,
+  "H4": {
+   "q12": 0.9757,
+   "ci": [
+    0.9579,
+    0.9921
+   ],
+   "n_objects": 185
+  },
+  "n_failing_paintings": 184,
+  "by_rewind_point": [
+   {
+    "at": 0,
+    "fix": 0.5525,
+    "fix_keep": 0.0018,
+    "kept": 0.0082,
+    "any_of_six_fix_keep": 0.0109
+   },
+   {
+    "at": 4,
+    "fix": 0.4828,
+    "fix_keep": 0.0462,
+    "kept": 0.0969,
+    "any_of_six_fix_keep": 0.1141
+   },
+   {
+    "at": 8,
+    "fix": 0.3768,
+    "fix_keep": 0.1748,
+    "kept": 0.5335,
+    "any_of_six_fix_keep": 0.4185
+   },
+   {
+    "at": 12,
+    "fix": 0.3306,
+    "fix_keep": 0.288,
+    "kept": 0.9176,
+    "any_of_six_fix_keep": 0.538
+   }
+  ]
+ },
+ "settings": {
+  "bootstrap": 2000,
+  "seed": 0,
+  "resampled": "captions",
+  "bar_H3b": 0.6
+ }
+}

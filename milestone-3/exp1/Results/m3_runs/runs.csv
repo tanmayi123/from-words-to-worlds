@@ -1,0 +1,2 @@
+config_id,owner,axis,split,n_prompts,seed_ids,seed_rule,sampler,schedule,steps,unet_calls,guidance,dtype,gpu,diffusers_version,torch_version,protocol_version,protocol_sha,git_commit,sec_per_image,n_images,n_flagged,started,finished,notes
+ddim-leading-s30-g7.5,Santhosh,m3 FID sample size,eval_2000,2000,3 4,"m2: 100000*seed_id + key, CPU float32 noise",ddim,leading,30,30,7.5,float16,NVIDIA GeForce RTX 5070 Laptop GPU,0.42.1,2.11.0+cu128,m2-v1,8b9a21852c0f,n/a,3.211,2298,10,2026-12-01 01:13:11 UTC,2026-12-01 03:18:22 UTC,fills seed_ids 3 and 4 for the FID sample-size study

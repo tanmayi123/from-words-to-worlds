@@ -1,0 +1,381 @@
+object,name,label,fname,split,role
+OBJ012,computer keyboard,11,OBJ012_001.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_002.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_003.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_004.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_005.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_006.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_007.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_008.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_009.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_010.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_011.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_012.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_013.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_014.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_015.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_016.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_017.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_018.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_019.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_020.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_021.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_022.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_023.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_024.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_025.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_026.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_027.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_028.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_029.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_030.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_031.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_032.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_033.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_034.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_035.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_036.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_037.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_038.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_039.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_040.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_041.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_042.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_043.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_044.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_045.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_046.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_047.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_048.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_049.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_050.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_051.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_052.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_053.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_054.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_055.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_056.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_057.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_058.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_059.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_060.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_061.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_062.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_063.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_064.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_065.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_066.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_067.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_068.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_069.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_070.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_071.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_072.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_073.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_074.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_075.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_076.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_077.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_078.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_079.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_080.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_081.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_082.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_083.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_084.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_085.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_086.jpg,val,reference
+OBJ012,computer keyboard,11,OBJ012_087.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_088.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_089.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_090.jpg,test,reference
+OBJ012,computer keyboard,11,OBJ012_091.jpeg,train,train
+OBJ012,computer keyboard,11,OBJ012_092.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_093.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_094.jpg,train,train
+OBJ012,computer keyboard,11,OBJ012_095.jpg,train,train
+OBJ037,candle,36,OBJ037_001.jpg,train,train
+OBJ037,candle,36,OBJ037_002.jpg,train,train
+OBJ037,candle,36,OBJ037_003.jpg,train,train
+OBJ037,candle,36,OBJ037_004.jpg,test,reference
+OBJ037,candle,36,OBJ037_005.jpg,train,train
+OBJ037,candle,36,OBJ037_006.jpg,train,train
+OBJ037,candle,36,OBJ037_007.jpg,test,reference
+OBJ037,candle,36,OBJ037_008.jpg,train,train
+OBJ037,candle,36,OBJ037_009.jpg,train,train
+OBJ037,candle,36,OBJ037_010.jpg,train,train
+OBJ037,candle,36,OBJ037_011.jpg,train,train
+OBJ037,candle,36,OBJ037_012.jpg,val,reference
+OBJ037,candle,36,OBJ037_013.jpg,train,train
+OBJ037,candle,36,OBJ037_014.jpg,train,train
+OBJ037,candle,36,OBJ037_015.jpg,val,reference
+OBJ037,candle,36,OBJ037_016.jpg,train,train
+OBJ037,candle,36,OBJ037_017.jpg,val,reference
+OBJ037,candle,36,OBJ037_018.jpg,train,train
+OBJ037,candle,36,OBJ037_019.jpg,test,reference
+OBJ037,candle,36,OBJ037_020.jpg,val,reference
+OBJ037,candle,36,OBJ037_021.jpg,train,train
+OBJ037,candle,36,OBJ037_022.jpg,train,train
+OBJ037,candle,36,OBJ037_023.jpg,test,reference
+OBJ037,candle,36,OBJ037_024.jpg,train,train
+OBJ037,candle,36,OBJ037_025.jpg,train,train
+OBJ037,candle,36,OBJ037_026.jpg,val,reference
+OBJ037,candle,36,OBJ037_027.jpg,test,reference
+OBJ037,candle,36,OBJ037_028.jpg,train,train
+OBJ037,candle,36,OBJ037_029.jpg,train,train
+OBJ037,candle,36,OBJ037_030.jpg,train,train
+OBJ037,candle,36,OBJ037_031.jpg,train,train
+OBJ037,candle,36,OBJ037_032.jpg,train,train
+OBJ037,candle,36,OBJ037_033.jpg,test,reference
+OBJ037,candle,36,OBJ037_034.jpg,train,train
+OBJ037,candle,36,OBJ037_035.jpg,val,reference
+OBJ037,candle,36,OBJ037_036.jpg,train,train
+OBJ037,candle,36,OBJ037_037.jpg,train,train
+OBJ037,candle,36,OBJ037_038.jpg,train,train
+OBJ037,candle,36,OBJ037_039.jpg,train,train
+OBJ037,candle,36,OBJ037_040.jpg,train,train
+OBJ037,candle,36,OBJ037_041.jpg,val,reference
+OBJ037,candle,36,OBJ037_042.jpg,train,train
+OBJ037,candle,36,OBJ037_043.jpg,train,train
+OBJ037,candle,36,OBJ037_044.jpg,train,train
+OBJ037,candle,36,OBJ037_045.jpg,test,reference
+OBJ037,candle,36,OBJ037_046.jpg,val,reference
+OBJ037,candle,36,OBJ037_047.jpg,test,reference
+OBJ037,candle,36,OBJ037_048.jpg,val,reference
+OBJ037,candle,36,OBJ037_049.jpg,train,train
+OBJ037,candle,36,OBJ037_050.jpg,train,train
+OBJ037,candle,36,OBJ037_051.jpg,test,reference
+OBJ037,candle,36,OBJ037_052.jpg,val,reference
+OBJ037,candle,36,OBJ037_053.jpg,test,reference
+OBJ037,candle,36,OBJ037_054.jpg,train,train
+OBJ037,candle,36,OBJ037_055.jpg,val,reference
+OBJ037,candle,36,OBJ037_056.jpg,train,train
+OBJ037,candle,36,OBJ037_057.jpg,train,train
+OBJ037,candle,36,OBJ037_058.jpg,train,train
+OBJ037,candle,36,OBJ037_059.jpg,train,train
+OBJ037,candle,36,OBJ037_060.jpg,train,train
+OBJ037,candle,36,OBJ037_061.jpg,train,train
+OBJ037,candle,36,OBJ037_062.jpg,test,reference
+OBJ037,candle,36,OBJ037_063.jpg,train,train
+OBJ037,candle,36,OBJ037_064.jpg,test,reference
+OBJ037,candle,36,OBJ037_065.jpg,train,train
+OBJ037,candle,36,OBJ037_066.jpg,train,train
+OBJ037,candle,36,OBJ037_067.jpg,train,train
+OBJ037,candle,36,OBJ037_068.jpg,train,train
+OBJ037,candle,36,OBJ037_069.jpg,train,train
+OBJ037,candle,36,OBJ037_070.jpg,val,reference
+OBJ037,candle,36,OBJ037_071.jpg,train,train
+OBJ037,candle,36,OBJ037_072.jpg,train,train
+OBJ037,candle,36,OBJ037_073.jpg,train,train
+OBJ037,candle,36,OBJ037_074.jpg,train,train
+OBJ037,candle,36,OBJ037_075.jpg,val,reference
+OBJ037,candle,36,OBJ037_076.jpg,train,train
+OBJ037,candle,36,OBJ037_077.jpg,val,reference
+OBJ037,candle,36,OBJ037_078.jpg,train,train
+OBJ037,candle,36,OBJ037_079.jpg,train,train
+OBJ037,candle,36,OBJ037_080.jpg,train,train
+OBJ037,candle,36,OBJ037_081.jpg,train,train
+OBJ037,candle,36,OBJ037_082.jpg,train,train
+OBJ037,candle,36,OBJ037_083.jpg,test,reference
+OBJ037,candle,36,OBJ037_084.jpg,train,train
+OBJ037,candle,36,OBJ037_085.jpg,train,train
+OBJ037,candle,36,OBJ037_086.jpg,train,train
+OBJ037,candle,36,OBJ037_087.jpg,val,reference
+OBJ037,candle,36,OBJ037_088.jpg,train,train
+OBJ037,candle,36,OBJ037_089.jpg,train,train
+OBJ037,candle,36,OBJ037_090.jpg,train,train
+OBJ037,candle,36,OBJ037_091.jpg,test,reference
+OBJ037,candle,36,OBJ037_092.jpg,train,train
+OBJ037,candle,36,OBJ037_093.jpg,train,train
+OBJ037,candle,36,OBJ037_094.jpg,train,train
+OBJ037,candle,36,OBJ037_095.jpg,train,train
+OBJ041,table fan,40,OBJ041_001.jpg,train,train
+OBJ041,table fan,40,OBJ041_002.jpg,train,train
+OBJ041,table fan,40,OBJ041_003.jpg,train,train
+OBJ041,table fan,40,OBJ041_004.jpg,train,train
+OBJ041,table fan,40,OBJ041_005.jpg,train,train
+OBJ041,table fan,40,OBJ041_006.jpg,train,train
+OBJ041,table fan,40,OBJ041_007.jpg,train,train
+OBJ041,table fan,40,OBJ041_008.jpg,train,train
+OBJ041,table fan,40,OBJ041_009.jpg,train,train
+OBJ041,table fan,40,OBJ041_010.jpg,test,reference
+OBJ041,table fan,40,OBJ041_011.jpg,val,reference
+OBJ041,table fan,40,OBJ041_012.jpg,train,train
+OBJ041,table fan,40,OBJ041_013.jpg,train,train
+OBJ041,table fan,40,OBJ041_014.jpg,train,train
+OBJ041,table fan,40,OBJ041_015.jpg,train,train
+OBJ041,table fan,40,OBJ041_016.jpg,train,train
+OBJ041,table fan,40,OBJ041_017.jpg,test,reference
+OBJ041,table fan,40,OBJ041_018.jpg,train,train
+OBJ041,table fan,40,OBJ041_019.jpg,train,train
+OBJ041,table fan,40,OBJ041_020.jpg,train,train
+OBJ041,table fan,40,OBJ041_021.jpg,train,train
+OBJ041,table fan,40,OBJ041_022.jpg,val,reference
+OBJ041,table fan,40,OBJ041_023.jpg,train,train
+OBJ041,table fan,40,OBJ041_024.jpg,train,train
+OBJ041,table fan,40,OBJ041_025.jpg,val,reference
+OBJ041,table fan,40,OBJ041_026.jpg,val,reference
+OBJ041,table fan,40,OBJ041_027.jpg,train,train
+OBJ041,table fan,40,OBJ041_028.jpg,val,reference
+OBJ041,table fan,40,OBJ041_029.jpg,train,train
+OBJ041,table fan,40,OBJ041_030.jpg,train,train
+OBJ041,table fan,40,OBJ041_031.jpg,test,reference
+OBJ041,table fan,40,OBJ041_032.jpg,train,train
+OBJ041,table fan,40,OBJ041_033.jpg,train,train
+OBJ041,table fan,40,OBJ041_034.jpg,train,train
+OBJ041,table fan,40,OBJ041_035.jpg,train,train
+OBJ041,table fan,40,OBJ041_036.jpg,train,train
+OBJ041,table fan,40,OBJ041_037.jpg,train,train
+OBJ041,table fan,40,OBJ041_038.jpg,train,train
+OBJ041,table fan,40,OBJ041_039.jpg,train,train
+OBJ041,table fan,40,OBJ041_040.jpg,train,train
+OBJ041,table fan,40,OBJ041_041.jpg,train,train
+OBJ041,table fan,40,OBJ041_042.jpg,train,train
+OBJ041,table fan,40,OBJ041_043.jpg,train,train
+OBJ041,table fan,40,OBJ041_044.jpg,train,train
+OBJ041,table fan,40,OBJ041_045.jpg,val,reference
+OBJ041,table fan,40,OBJ041_046.jpg,train,train
+OBJ041,table fan,40,OBJ041_047.jpg,test,reference
+OBJ041,table fan,40,OBJ041_048.jpg,train,train
+OBJ041,table fan,40,OBJ041_049.jpg,test,reference
+OBJ041,table fan,40,OBJ041_050.jpg,train,train
+OBJ041,table fan,40,OBJ041_051.jpg,train,train
+OBJ041,table fan,40,OBJ041_052.jpg,val,reference
+OBJ041,table fan,40,OBJ041_053.jpg,val,reference
+OBJ041,table fan,40,OBJ041_054.jpg,test,reference
+OBJ041,table fan,40,OBJ041_055.jpg,train,train
+OBJ041,table fan,40,OBJ041_056.jpg,train,train
+OBJ041,table fan,40,OBJ041_057.jpg,test,reference
+OBJ041,table fan,40,OBJ041_058.jpg,train,train
+OBJ041,table fan,40,OBJ041_059.jpg,test,reference
+OBJ041,table fan,40,OBJ041_060.jpg,val,reference
+OBJ041,table fan,40,OBJ041_061.jpg,train,train
+OBJ041,table fan,40,OBJ041_062.jpg,train,train
+OBJ041,table fan,40,OBJ041_063.jpg,train,train
+OBJ041,table fan,40,OBJ041_064.jpg,train,train
+OBJ041,table fan,40,OBJ041_065.jpg,test,reference
+OBJ041,table fan,40,OBJ041_066.jpg,train,train
+OBJ041,table fan,40,OBJ041_067.jpg,train,train
+OBJ041,table fan,40,OBJ041_068.jpg,val,reference
+OBJ041,table fan,40,OBJ041_069.jpg,train,train
+OBJ041,table fan,40,OBJ041_070.jpg,train,train
+OBJ041,table fan,40,OBJ041_071.jpg,val,reference
+OBJ041,table fan,40,OBJ041_072.jpg,val,reference
+OBJ041,table fan,40,OBJ041_073.jpg,train,train
+OBJ041,table fan,40,OBJ041_074.jpg,test,reference
+OBJ041,table fan,40,OBJ041_075.jpg,test,reference
+OBJ041,table fan,40,OBJ041_076.jpg,train,train
+OBJ041,table fan,40,OBJ041_077.jpg,test,reference
+OBJ041,table fan,40,OBJ041_078.jpg,train,train
+OBJ041,table fan,40,OBJ041_079.jpg,train,train
+OBJ041,table fan,40,OBJ041_080.jpg,train,train
+OBJ041,table fan,40,OBJ041_081.jpg,train,train
+OBJ041,table fan,40,OBJ041_082.jpg,train,train
+OBJ041,table fan,40,OBJ041_083.jpg,val,reference
+OBJ041,table fan,40,OBJ041_084.jpg,train,train
+OBJ041,table fan,40,OBJ041_085.jpg,train,train
+OBJ041,table fan,40,OBJ041_086.jpg,train,train
+OBJ041,table fan,40,OBJ041_087.jpg,train,train
+OBJ041,table fan,40,OBJ041_088.jpg,train,train
+OBJ041,table fan,40,OBJ041_089.jpg,test,reference
+OBJ041,table fan,40,OBJ041_090.jpg,val,reference
+OBJ041,table fan,40,OBJ041_091.jpg,train,train
+OBJ041,table fan,40,OBJ041_092.jpg,train,train
+OBJ041,table fan,40,OBJ041_093.jpg,train,train
+OBJ041,table fan,40,OBJ041_094.jpg,train,train
+OBJ041,table fan,40,OBJ041_095.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_001.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_002.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_003.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_004.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_005.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_006.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_007.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_008.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_009.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_010.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_011.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_012.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_013.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_014.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_015.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_016.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_017.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_018.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_019.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_020.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_021.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_022.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_023.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_024.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_025.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_026.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_027.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_028.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_029.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_030.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_031.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_032.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_033.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_034.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_035.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_036.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_037.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_038.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_039.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_040.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_041.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_042.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_043.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_044.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_045.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_046.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_047.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_048.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_049.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_050.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_051.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_052.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_053.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_054.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_055.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_056.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_057.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_058.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_059.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_060.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_061.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_062.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_063.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_064.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_065.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_066.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_067.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_068.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_069.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_070.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_071.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_072.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_073.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_074.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_075.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_076.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_077.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_078.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_079.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_080.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_081.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_082.jpg,test,reference
+OBJ046,smartwatch,45,OBJ046_083.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_084.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_085.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_086.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_087.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_088.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_089.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_090.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_091.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_092.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_093.jpg,train,train
+OBJ046,smartwatch,45,OBJ046_094.jpg,val,reference
+OBJ046,smartwatch,45,OBJ046_095.jpg,train,train

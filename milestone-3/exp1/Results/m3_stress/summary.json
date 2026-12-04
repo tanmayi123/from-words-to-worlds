@@ -1,0 +1,1011 @@
+{
+  "status": "not pre-registered: the Milestone 2 stress benchmark under the protocol, from the Milestone 2 feedback",
+  "limit": null,
+  "prompts": 200,
+  "settings": {
+    "sampler": "ddim",
+    "schedule": "leading",
+    "steps": 30,
+    "guidance": 7.5,
+    "seed_ids": [
+      0,
+      1,
+      2
+    ],
+    "seed_rule": "m2: 100000*seed_id + key, CPU float32 noise",
+    "protocol_version": "m2-v1"
+  },
+  "rules": {
+    "source": "milestone-2/exp3/notebooks/Praniti_M2_StressPrompt_Benchmark.ipynb, unchanged",
+    "detector": "Faster R-CNN ResNet-50 FPN v2, score at least 0.5",
+    "clip": "openai/clip-vit-large-patch14",
+    "spatial_margin": 0.05,
+    "colours": [
+      "red",
+      "blue",
+      "green",
+      "yellow",
+      "black",
+      "white",
+      "purple",
+      "orange"
+    ],
+    "project_judges": "drawn when Faster R-CNN v2 is at least 0.5 or OWL-ViT at least 0.1",
+    "intervals": "95% bootstrap over prompts, 2000 resamples, seed 0; a prompt's seeds move together",
+    "pass_rate": "mean over prompts of each prompt's mean over its seeds, blacked-out images left out"
+  },
+  "models": {
+    "clip": {
+      "images": 600,
+      "blacked_out": 3,
+      "seconds_per_image": 3.553,
+      "config_id": "ddim-leading-s30-g7.5",
+      "protocol_sha": "8b9a21852c0f",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "seed_ids": [
+        0,
+        1,
+        2
+      ],
+      "scored": 597
+    },
+    "bert": {
+      "images": 600,
+      "blacked_out": 1,
+      "seconds_per_image": 3.316,
+      "config_id": "bert-ddim-leading-s30-g7.5",
+      "protocol_sha": "8b9a21852c0f",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "seed_ids": [
+        0,
+        1,
+        2
+      ],
+      "scored": 599
+    },
+    "clip-connector": {
+      "images": 600,
+      "blacked_out": 2,
+      "seconds_per_image": 3.333,
+      "config_id": "clip-connector-ddim-leading-s30-g7.5",
+      "protocol_sha": "8b9a21852c0f",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "seed_ids": [
+        0,
+        1,
+        2
+      ],
+      "scored": 598
+    },
+    "t5": {
+      "images": 600,
+      "blacked_out": 2,
+      "seconds_per_image": 3.182,
+      "config_id": "t5-ddim-leading-s30-g7.5",
+      "protocol_sha": "8b9a21852c0f",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "seed_ids": [
+        0,
+        1,
+        2
+      ],
+      "scored": 598
+    }
+  },
+  "by_family": [
+    {
+      "model": "clip",
+      "family": "multi_object",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.16666666666666666,
+        "lo": 0.10833333333333332,
+        "hi": 0.2333333333333333,
+        "prompts": 40
+      },
+      "objects_found": 0.6249999999999999,
+      "all_drawn": {
+        "value": 0.3,
+        "lo": 0.21666666666666667,
+        "hi": 0.39166666666666666,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7305555555555555,
+      "split": {
+        "correct": 0.16666666666666666,
+        "wrong": 0.0,
+        "not_drawn": 0.8333333333333334,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "clip",
+      "family": "counting",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.2333333333333333,
+        "lo": 0.15,
+        "hi": 0.32499999999999996,
+        "prompts": 40
+      },
+      "off_by_one": 0.55,
+      "present": 0.9916666666666668,
+      "all_drawn": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "prompts": 40
+      },
+      "objects_drawn": 1.0,
+      "split": {
+        "correct": 0.23333333333333334,
+        "wrong": 0.7583333333333333,
+        "not_drawn": 0.008333333333333333,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "clip",
+      "family": "colour_binding",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.05833333333333333,
+        "lo": 0.016666666666666666,
+        "hi": 0.10833333333333332,
+        "prompts": 40
+      },
+      "both_present": 0.2583333333333333,
+      "swapped": 0.025,
+      "all_drawn": {
+        "value": 0.2916666666666667,
+        "lo": 0.20812500000000003,
+        "hi": 0.38333333333333336,
+        "prompts": 40
+      },
+      "objects_drawn": 0.6291666666666667,
+      "split": {
+        "correct": 0.058333333333333334,
+        "wrong": 0.2,
+        "not_drawn": 0.7416666666666667,
+        "unjudged": 0.0
+      },
+      "colour_verdicts": {
+        "missing": 89,
+        "other": 21,
+        "correct": 7,
+        "swapped": 3
+      }
+    },
+    {
+      "model": "clip",
+      "family": "spatial",
+      "images": 120,
+      "blacked_out": 2,
+      "scored": 118,
+      "pass_rate": {
+        "value": 0.1916666666666667,
+        "lo": 0.1125,
+        "hi": 0.27927083333333275,
+        "prompts": 40
+      },
+      "both_present": 0.3583333333333333,
+      "all_drawn": {
+        "value": 0.4745762711864407,
+        "lo": 0.3559322033898305,
+        "hi": 0.6,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7372881355932204,
+      "split": {
+        "correct": 0.1864406779661017,
+        "wrong": 0.1694915254237288,
+        "not_drawn": 0.6440677966101694,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "clip",
+      "family": "word_order",
+      "images": 120,
+      "blacked_out": 1,
+      "scored": 119,
+      "pass_rate": {
+        "value": 0.5583333333333333,
+        "lo": 0.433125,
+        "hi": 0.675,
+        "prompts": 40
+      },
+      "both_present": 0.35416666666666663,
+      "all_drawn": {
+        "value": 0.48739495798319327,
+        "lo": 0.36666666666666664,
+        "hi": 0.6083792372881353,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7436974789915967,
+      "split": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "not_drawn": 0.6470588235294118,
+        "unjudged": 0.35294117647058826
+      }
+    },
+    {
+      "model": "bert",
+      "family": "multi_object",
+      "images": 120,
+      "blacked_out": 1,
+      "scored": 119,
+      "pass_rate": {
+        "value": 0.041666666666666664,
+        "lo": 0.008333333333333333,
+        "hi": 0.075,
+        "prompts": 40
+      },
+      "objects_found": 0.475,
+      "all_drawn": {
+        "value": 0.12605042016806722,
+        "lo": 0.058333333333333334,
+        "hi": 0.20168067226890757,
+        "prompts": 40
+      },
+      "objects_drawn": 0.5910364145658263,
+      "split": {
+        "correct": 0.04201680672268908,
+        "wrong": 0.0,
+        "not_drawn": 0.957983193277311,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "bert",
+      "family": "counting",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.24166666666666664,
+        "lo": 0.15,
+        "hi": 0.3416666666666667,
+        "prompts": 40
+      },
+      "off_by_one": 0.6166666666666666,
+      "present": 0.975,
+      "all_drawn": {
+        "value": 0.9916666666666667,
+        "lo": 0.975,
+        "hi": 1.0,
+        "prompts": 40
+      },
+      "objects_drawn": 0.9916666666666667,
+      "split": {
+        "correct": 0.24166666666666667,
+        "wrong": 0.7333333333333333,
+        "not_drawn": 0.025,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "bert",
+      "family": "colour_binding",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.008333333333333333,
+        "lo": 0.0,
+        "hi": 0.025,
+        "prompts": 40
+      },
+      "both_present": 0.13333333333333333,
+      "swapped": 0.008333333333333333,
+      "all_drawn": {
+        "value": 0.19166666666666668,
+        "lo": 0.10833333333333334,
+        "hi": 0.2835416666666655,
+        "prompts": 40
+      },
+      "objects_drawn": 0.5833333333333334,
+      "split": {
+        "correct": 0.008333333333333333,
+        "wrong": 0.125,
+        "not_drawn": 0.8666666666666667,
+        "unjudged": 0.0
+      },
+      "colour_verdicts": {
+        "missing": 104,
+        "other": 14,
+        "correct": 1,
+        "swapped": 1
+      }
+    },
+    {
+      "model": "bert",
+      "family": "spatial",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.2,
+        "lo": 0.11666666666666665,
+        "hi": 0.3,
+        "prompts": 40
+      },
+      "both_present": 0.29166666666666663,
+      "all_drawn": {
+        "value": 0.45,
+        "lo": 0.3416666666666667,
+        "hi": 0.5666666666666667,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7208333333333333,
+      "split": {
+        "correct": 0.2,
+        "wrong": 0.09166666666666666,
+        "not_drawn": 0.7083333333333334,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "bert",
+      "family": "word_order",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.5166666666666666,
+        "lo": 0.3916666666666666,
+        "hi": 0.6416666666666666,
+        "prompts": 40
+      },
+      "both_present": 0.18333333333333332,
+      "all_drawn": {
+        "value": 0.4166666666666667,
+        "lo": 0.2916666666666667,
+        "hi": 0.5583333333333333,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7083333333333334,
+      "split": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "not_drawn": 0.8166666666666667,
+        "unjudged": 0.18333333333333332
+      }
+    },
+    {
+      "model": "clip-connector",
+      "family": "multi_object",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.09999999999999999,
+        "lo": 0.05,
+        "hi": 0.16666666666666666,
+        "prompts": 40
+      },
+      "objects_found": 0.5611111111111111,
+      "all_drawn": {
+        "value": 0.24166666666666667,
+        "lo": 0.15,
+        "hi": 0.35,
+        "prompts": 40
+      },
+      "objects_drawn": 0.6694444444444444,
+      "split": {
+        "correct": 0.1,
+        "wrong": 0.0,
+        "not_drawn": 0.9,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "clip-connector",
+      "family": "counting",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.3083333333333333,
+        "lo": 0.21666666666666665,
+        "hi": 0.4083333333333333,
+        "prompts": 40
+      },
+      "off_by_one": 0.5916666666666666,
+      "present": 0.9916666666666666,
+      "all_drawn": {
+        "value": 0.9916666666666667,
+        "lo": 0.975,
+        "hi": 1.0,
+        "prompts": 40
+      },
+      "objects_drawn": 0.9916666666666667,
+      "split": {
+        "correct": 0.30833333333333335,
+        "wrong": 0.6833333333333333,
+        "not_drawn": 0.008333333333333333,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "clip-connector",
+      "family": "colour_binding",
+      "images": 120,
+      "blacked_out": 1,
+      "scored": 119,
+      "pass_rate": {
+        "value": 0.008333333333333333,
+        "lo": 0.0,
+        "hi": 0.025,
+        "prompts": 40
+      },
+      "both_present": 0.13333333333333333,
+      "swapped": 0.016666666666666666,
+      "all_drawn": {
+        "value": 0.226890756302521,
+        "lo": 0.15,
+        "hi": 0.3135593220338983,
+        "prompts": 40
+      },
+      "objects_drawn": 0.6092436974789915,
+      "split": {
+        "correct": 0.008403361344537815,
+        "wrong": 0.12605042016806722,
+        "not_drawn": 0.865546218487395,
+        "unjudged": 0.0
+      },
+      "colour_verdicts": {
+        "missing": 103,
+        "other": 13,
+        "swapped": 2,
+        "correct": 1
+      }
+    },
+    {
+      "model": "clip-connector",
+      "family": "spatial",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.19999999999999998,
+        "lo": 0.125,
+        "hi": 0.2833333333333333,
+        "prompts": 40
+      },
+      "both_present": 0.35,
+      "all_drawn": {
+        "value": 0.4666666666666667,
+        "lo": 0.35833333333333334,
+        "hi": 0.575,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7333333333333333,
+      "split": {
+        "correct": 0.2,
+        "wrong": 0.15,
+        "not_drawn": 0.65,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "clip-connector",
+      "family": "word_order",
+      "images": 120,
+      "blacked_out": 1,
+      "scored": 119,
+      "pass_rate": {
+        "value": 0.5833333333333333,
+        "lo": 0.45,
+        "hi": 0.7,
+        "prompts": 40
+      },
+      "both_present": 0.3,
+      "all_drawn": {
+        "value": 0.42857142857142855,
+        "lo": 0.30833333333333335,
+        "hi": 0.5583333333333333,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7100840336134454,
+      "split": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "not_drawn": 0.6974789915966386,
+        "unjudged": 0.3025210084033613
+      }
+    },
+    {
+      "model": "t5",
+      "family": "multi_object",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.05833333333333333,
+        "lo": 0.025,
+        "hi": 0.1,
+        "prompts": 40
+      },
+      "objects_found": 0.475,
+      "all_drawn": {
+        "value": 0.1,
+        "lo": 0.058333333333333334,
+        "hi": 0.15,
+        "prompts": 40
+      },
+      "objects_drawn": 0.5861111111111111,
+      "split": {
+        "correct": 0.058333333333333334,
+        "wrong": 0.0,
+        "not_drawn": 0.9416666666666667,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "t5",
+      "family": "counting",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.29999999999999993,
+        "lo": 0.2,
+        "hi": 0.4083333333333333,
+        "prompts": 40
+      },
+      "off_by_one": 0.6,
+      "present": 0.9666666666666666,
+      "all_drawn": {
+        "value": 0.9833333333333333,
+        "lo": 0.95,
+        "hi": 1.0,
+        "prompts": 40
+      },
+      "objects_drawn": 0.9833333333333333,
+      "split": {
+        "correct": 0.3,
+        "wrong": 0.6666666666666666,
+        "not_drawn": 0.03333333333333333,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "t5",
+      "family": "colour_binding",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.008333333333333333,
+        "lo": 0.0,
+        "hi": 0.025,
+        "prompts": 40
+      },
+      "both_present": 0.11666666666666665,
+      "swapped": 0.0,
+      "all_drawn": {
+        "value": 0.18333333333333332,
+        "lo": 0.10812500000000001,
+        "hi": 0.26666666666666666,
+        "prompts": 40
+      },
+      "objects_drawn": 0.5791666666666667,
+      "split": {
+        "correct": 0.008333333333333333,
+        "wrong": 0.10833333333333334,
+        "not_drawn": 0.8833333333333333,
+        "unjudged": 0.0
+      },
+      "colour_verdicts": {
+        "missing": 106,
+        "other": 13,
+        "correct": 1
+      }
+    },
+    {
+      "model": "t5",
+      "family": "spatial",
+      "images": 120,
+      "blacked_out": 0,
+      "scored": 120,
+      "pass_rate": {
+        "value": 0.19166666666666662,
+        "lo": 0.11666666666666665,
+        "hi": 0.275,
+        "prompts": 40
+      },
+      "both_present": 0.31666666666666665,
+      "all_drawn": {
+        "value": 0.45,
+        "lo": 0.35833333333333334,
+        "hi": 0.55,
+        "prompts": 40
+      },
+      "objects_drawn": 0.725,
+      "split": {
+        "correct": 0.19166666666666668,
+        "wrong": 0.125,
+        "not_drawn": 0.6833333333333333,
+        "unjudged": 0.0
+      }
+    },
+    {
+      "model": "t5",
+      "family": "word_order",
+      "images": 120,
+      "blacked_out": 2,
+      "scored": 118,
+      "pass_rate": {
+        "value": 0.4833333333333334,
+        "lo": 0.3416666666666667,
+        "hi": 0.6083333333333333,
+        "prompts": 40
+      },
+      "both_present": 0.19166666666666665,
+      "all_drawn": {
+        "value": 0.4152542372881356,
+        "lo": 0.288135593220339,
+        "hi": 0.5517468239564427,
+        "prompts": 40
+      },
+      "objects_drawn": 0.7076271186440678,
+      "split": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "not_drawn": 0.8050847457627118,
+        "unjudged": 0.19491525423728814
+      }
+    }
+  ],
+  "m2_baseline": {
+    "what": "PNDM, guidance 7.5, seeds 0 to 2 drawn on the GPU, before the protocol (milestone-2/exp3/results/baseline_by_family.csv); intervals from 5,000 resamples",
+    "by_family": {
+      "multi_object": {
+        "pass rate": 0.12916666666666665,
+        "ci_lo": 0.06666666666666667,
+        "ci_hi": 0.20416666666666666,
+        "prompts": 40.0,
+        "objects_found": 0.5930555555555556,
+        "off_by_one": null,
+        "present": null,
+        "both_present": null,
+        "swapped": null
+      },
+      "counting": {
+        "pass rate": 0.29166666666666663,
+        "ci_lo": 0.20833333333333331,
+        "ci_hi": 0.3833333333333333,
+        "prompts": 40.0,
+        "objects_found": null,
+        "off_by_one": 0.6416666666666666,
+        "present": 0.9833333333333334,
+        "both_present": null,
+        "swapped": null
+      },
+      "colour_binding": {
+        "pass rate": 0.03333333333333333,
+        "ci_lo": 0.008333333333333333,
+        "ci_hi": 0.06666666666666667,
+        "prompts": 40.0,
+        "objects_found": null,
+        "off_by_one": null,
+        "present": null,
+        "both_present": 0.24999999999999994,
+        "swapped": 0.05
+      },
+      "spatial": {
+        "pass rate": 0.20833333333333331,
+        "ci_lo": 0.13333333333333333,
+        "ci_hi": 0.29166666666666663,
+        "prompts": 40.0,
+        "objects_found": null,
+        "off_by_one": null,
+        "present": null,
+        "both_present": 0.4416666666666666,
+        "swapped": null
+      },
+      "word_order": {
+        "pass rate": 0.525,
+        "ci_lo": 0.3916666666666667,
+        "ci_hi": 0.65,
+        "prompts": 40.0,
+        "objects_found": null,
+        "off_by_one": null,
+        "present": null,
+        "both_present": 0.25,
+        "swapped": null
+      }
+    }
+  },
+  "against_clip": {
+    "what": "exploratory: each other model minus CLIP on the same prompts and seeds",
+    "by_family": [
+      {
+        "model": "bert",
+        "family": "multi_object",
+        "pass_rate": {
+          "value": -0.12916666666666665,
+          "lo": -0.19583333333333333,
+          "hi": -0.062395833333333886,
+          "prompts": 40,
+          "pairs": 119
+        },
+        "all_drawn": {
+          "value": -0.17083333333333334,
+          "lo": -0.29166666666666663,
+          "hi": -0.04583333333333332,
+          "prompts": 40,
+          "pairs": 119
+        }
+      },
+      {
+        "model": "bert",
+        "family": "counting",
+        "pass_rate": {
+          "value": 0.008333333333333335,
+          "lo": -0.06666666666666667,
+          "hi": 0.08333333333333333,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.008333333333333333,
+          "lo": -0.025,
+          "hi": 0.0,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "bert",
+        "family": "colour_binding",
+        "pass_rate": {
+          "value": -0.049999999999999996,
+          "lo": -0.09999999999999999,
+          "hi": -0.008333333333333333,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.1,
+          "lo": -0.19999999999999998,
+          "hi": -0.008333333333333331,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "bert",
+        "family": "spatial",
+        "pass_rate": {
+          "value": 0.012499999999999994,
+          "lo": -0.05416666666666666,
+          "hi": 0.08333333333333333,
+          "prompts": 40,
+          "pairs": 118
+        },
+        "all_drawn": {
+          "value": -0.020833333333333332,
+          "lo": -0.12916666666666665,
+          "hi": 0.0875,
+          "prompts": 40,
+          "pairs": 118
+        }
+      },
+      {
+        "model": "bert",
+        "family": "word_order",
+        "pass_rate": {
+          "value": -0.05,
+          "lo": -0.15,
+          "hi": 0.04166666666666667,
+          "prompts": 40,
+          "pairs": 119
+        },
+        "all_drawn": {
+          "value": -0.07083333333333335,
+          "lo": -0.17916666666666664,
+          "hi": 0.03749999999999999,
+          "prompts": 40,
+          "pairs": 119
+        }
+      },
+      {
+        "model": "clip-connector",
+        "family": "multi_object",
+        "pass_rate": {
+          "value": -0.06666666666666667,
+          "lo": -0.125,
+          "hi": 0.0,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.05833333333333333,
+          "lo": -0.13333333333333333,
+          "hi": 0.025,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "clip-connector",
+        "family": "counting",
+        "pass_rate": {
+          "value": 0.075,
+          "lo": 0.016666666666666666,
+          "hi": 0.13333333333333333,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.008333333333333333,
+          "lo": -0.025,
+          "hi": 0.0,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "clip-connector",
+        "family": "colour_binding",
+        "pass_rate": {
+          "value": -0.05,
+          "lo": -0.09999999999999999,
+          "hi": -0.008333333333333333,
+          "prompts": 40,
+          "pairs": 119
+        },
+        "all_drawn": {
+          "value": -0.0625,
+          "lo": -0.16666666666666666,
+          "hi": 0.041666666666666664,
+          "prompts": 40,
+          "pairs": 119
+        }
+      },
+      {
+        "model": "clip-connector",
+        "family": "spatial",
+        "pass_rate": {
+          "value": 0.016666666666666666,
+          "lo": -0.049999999999999996,
+          "hi": 0.075,
+          "prompts": 40,
+          "pairs": 118
+        },
+        "all_drawn": {
+          "value": 0.0,
+          "lo": -0.075,
+          "hi": 0.075,
+          "prompts": 40,
+          "pairs": 118
+        }
+      },
+      {
+        "model": "clip-connector",
+        "family": "word_order",
+        "pass_rate": {
+          "value": 0.024999999999999994,
+          "lo": -0.05833333333333333,
+          "hi": 0.11666666666666665,
+          "prompts": 40,
+          "pairs": 118
+        },
+        "all_drawn": {
+          "value": -0.054166666666666655,
+          "lo": -0.15833333333333333,
+          "hi": 0.05,
+          "prompts": 40,
+          "pairs": 118
+        }
+      },
+      {
+        "model": "t5",
+        "family": "multi_object",
+        "pass_rate": {
+          "value": -0.10833333333333332,
+          "lo": -0.18333333333333332,
+          "hi": -0.041666666666666664,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.2,
+          "lo": -0.29166666666666663,
+          "hi": -0.10833333333333332,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "t5",
+        "family": "counting",
+        "pass_rate": {
+          "value": 0.06666666666666667,
+          "lo": -0.01666666666666667,
+          "hi": 0.15,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.016666666666666666,
+          "lo": -0.05,
+          "hi": 0.0,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "t5",
+        "family": "colour_binding",
+        "pass_rate": {
+          "value": -0.049999999999999996,
+          "lo": -0.09999999999999999,
+          "hi": -0.008333333333333333,
+          "prompts": 40,
+          "pairs": 120
+        },
+        "all_drawn": {
+          "value": -0.10833333333333332,
+          "lo": -0.20833333333333331,
+          "hi": -5.4123372450483956e-18,
+          "prompts": 40,
+          "pairs": 120
+        }
+      },
+      {
+        "model": "t5",
+        "family": "spatial",
+        "pass_rate": {
+          "value": 0.004166666666666666,
+          "lo": -0.07093749999999999,
+          "hi": 0.08333333333333333,
+          "prompts": 40,
+          "pairs": 118
+        },
+        "all_drawn": {
+          "value": -0.01666666666666667,
+          "lo": -0.10833333333333332,
+          "hi": 0.075,
+          "prompts": 40,
+          "pairs": 118
+        }
+      },
+      {
+        "model": "t5",
+        "family": "word_order",
+        "pass_rate": {
+          "value": -0.07916666666666666,
+          "lo": -0.17916666666666664,
+          "hi": 0.01666666666666667,
+          "prompts": 40,
+          "pairs": 117
+        },
+        "all_drawn": {
+          "value": -0.04583333333333332,
+          "lo": -0.1958333333333333,
+          "hi": 0.09999999999999998,
+          "prompts": 40,
+          "pairs": 117
+        }
+      }
+    ]
+  },
+  "word_order": "word order cannot be measured with the CLIP judge: CLIP is itself largely blind to word order, so its pass rate sits near the 0.5 of a coin flip. It is reported as in Milestone 2, as a limit of the judge and not as a model result",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "diffusers": "0.42.1",
+    "transformers": "5.22.1"
+  },
+  "script_sha256": "e380e732e7f996467f2ae8ac2c02d8740f39b8b9428a7ba34101aaedb51fee97",
+  "figure": "Results/m3_stress/figures/by_family.png"
+}

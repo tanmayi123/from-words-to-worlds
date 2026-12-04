@@ -1,0 +1,133 @@
+{
+  "experiment": "E2, possible futures (pre-registered)",
+  "preregistration": "docs/m3_preregistration.md, section 3",
+  "limit": null,
+  "protocol_version": "m2-v1",
+  "protocol_sha": "8b9a21852c0f",
+  "script_sha": "c851d7798abf",
+  "analyzed_at": "2026-12-01 08:51:25 UTC",
+  "settings": {
+    "rewind_points": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "futures_per_point": 6,
+    "eta": 1.0,
+    "continuation_noise": "CPU, seed int('9' + seed_id + caption_idx:05d + at:02d + future)",
+    "keep": "lpips < 0.4",
+    "n_boot": 2000,
+    "boot_seed": 0,
+    "n_shuffle": 2000,
+    "shuffle_seed": 0,
+    "alpha": 0.05,
+    "holm_family": [
+      "H1",
+      "H2",
+      "H3"
+    ]
+  },
+  "counts": {
+    "selected_failing": 184,
+    "selected_controls": 100,
+    "repaints_differing": 0,
+    "repaints_differing_failing": 0,
+    "repaints_differing_control": 0,
+    "analyzed_failing": 184,
+    "analyzed_controls": 100,
+    "futures": 6816,
+    "futures_blacked_out": 21,
+    "missing_objects": 190,
+    "found_objects_failing": 149,
+    "objects_control": 185
+  },
+  "seconds_per_future": {
+    "mean": 2.492,
+    "by_rewind_point": {
+      "0": 3.076,
+      "4": 2.679,
+      "8": 2.305,
+      "12": 1.908
+    }
+  },
+  "H1": {
+    "statistic": "mean of q(0) - q(12) over missing objects",
+    "estimate": 0.2675,
+    "ci95": [
+      0.2171,
+      0.3192
+    ],
+    "p_one_sided": 0.0,
+    "q0": 0.493,
+    "q12": 0.2254,
+    "n_objects": 190,
+    "n_captions": 126,
+    "p_holm": 0.0,
+    "reading": "SUPPORTED"
+  },
+  "H2": {
+    "statistic": "mean D over missing objects with commit step 1 to 12",
+    "estimate": 0.1587,
+    "ci95": [
+      0.1105,
+      0.2078
+    ],
+    "p_placebo": 0.226,
+    "placebo_mean": 0.1524,
+    "placebo_95_range": [
+      0.1359,
+      0.168
+    ],
+    "n_shuffles": 2000,
+    "n_objects": 84,
+    "n_captions": 63,
+    "n_missing_outside_range": 106,
+    "n_classes": 39,
+    "p_holm": 0.452,
+    "reading": "NOT_SUPPORTED"
+  },
+  "H3": {
+    "a": {
+      "statistic": "mean over failing paintings of (fix-and-keep rate after 8 steps minus from the starting noise)",
+      "estimate": 0.1322,
+      "ci95": [
+        0.1002,
+        0.1696
+      ],
+      "p": 0.0,
+      "fix_and_keep_0": 0.0009,
+      "fix_and_keep_8": 0.1332
+    },
+    "b": {
+      "statistic": "mean fix rate after 8 steps / mean fix rate from the starting noise",
+      "estimate": 0.6195,
+      "ci95": [
+        0.5394,
+        0.7007
+      ],
+      "p": 0.325,
+      "fix_0": 0.4928,
+      "fix_8": 0.3053,
+      "margin": 0.6
+    },
+    "p_one_sided": 0.325,
+    "n_paintings": 184,
+    "n_captions": 126,
+    "p_holm": 0.452,
+    "reading": "NOT_SUPPORTED"
+  },
+  "H4": {
+    "statistic": "mean q(12) over objects of the control paintings",
+    "estimate": 0.9865,
+    "ci95": [
+      0.975,
+      0.9957
+    ],
+    "level": 0.9,
+    "estimate_at_least_level": true,
+    "ci_above_level": true,
+    "n_objects": 185,
+    "n_captions": 93
+  }
+}
