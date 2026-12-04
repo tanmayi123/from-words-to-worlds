@@ -1,0 +1,14 @@
+{
+  "train2017_photos": 118287,
+  "excluded_by_lists": 74168,
+  "excluded_short_side_under_256": 822,
+  "eligible": 43791,
+  "seed": 2033,
+  "reference": 10000,
+  "floor": 4000,
+  "overlap_reference_floor": 0,
+  "exclusion_files": {
+    "connector_training_images.csv": 72932,
+    "m1_lora_training_images.csv": 3150
+  }
+}

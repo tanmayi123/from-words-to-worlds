@@ -1,0 +1,5 @@
+{
+  "connector_training_photos": 72932,
+  "eval_2000_captions_identical": 105,
+  "eval_500_captions_identical": 27
+}
