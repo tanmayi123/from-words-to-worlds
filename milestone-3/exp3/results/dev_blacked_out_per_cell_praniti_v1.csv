@@ -1,0 +1,5 @@
+model,g3,g7.5,g12
+clip,6,5,6
+clip-connector,4,1,1
+bert,7,3,1
+t5,7,2,3
