@@ -1,0 +1,358 @@
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{pifont}
+\usepackage{microtype}
+\usepackage{eso-pic}
+\usepackage[hidelinks,pdfauthor={},pdfcreator={},pdfproducer={},pdfsubject={},pdfkeywords={},pdftitle={Time Travel Inside a Diffusion Model: Milestone 3}]{hyperref}
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+\graphicspath{{figs/}}
+\newcommand{\yes}{{\scriptsize\ding{51}}}
+\newcommand{\no}{{\scriptsize\ding{55}}}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\tl}[2]{\includegraphics[width=#1]{tiles/#2}}
+\newcommand{\eg}{e.g.}
+\renewcommand{\arraystretch}{1.08}
+
+\begin{document}
+\pagestyle{plain}
+\AddToShipoutPictureFG*{\AtPageUpperLeft{\setlength{\unitlength}{1bp}\put(48.9,-110.9){\includegraphics[height=63.9bp]{ink-clock.pdf}}}}
+
+\twocolumn[{%
+{\centering
+{\fontsize{21}{24}\selectfont Time Travel Inside a Diffusion Model\par}
+\vspace{1pt}
+{\large Milestone 3: Evaluation and Intervention\par}
+\vspace{3pt}
+{Tanmayi Shurpali, Santhoshkumar Chandrasekar, Praniti Sunil Kale, Mukul Sridar Haladhi\par}
+{\small IE 7615 Deep Learning for AI, Group 7, Northeastern University, Boston, MA, December 4, 2026\par}
+{\small Repository: \url{https://github.com/tanmayi123/from-words-to-worlds} (folder \texttt{milestone-3/})\par}
+}
+\vspace{3pt}
+{\centering\textsc{One-Page Summary}\par}
+\vspace{1pt}
+\small
+\noindent\textbf{What we evaluated.} Four ways of conditioning Stable Diffusion 1.5 on a caption: its own CLIP text encoder, and CLIP, BERT and T5 each passed through a trained connector into the 77 states the model reads. All four run through the Milestone 2 protocol unchanged, so every model paints every caption from the same starting noise. Before any test image was scored we wrote down the main designs, hypotheses and decision rules in a pre-registration (Section~I). Besides comparing the models, we tested the question this project is named for: once a painting has lost an object, how far back in time do we have to go to get it back? To find out, we keep a failing painting up to some step and finish it several times with fresh noise; each finish is a future. One shared script painted the 35,000 test and development images on a laptop GPU and on Colab and Kaggle T4s; the futures add 6,816 pictures, the stress prompts 2,400 and our own objects 400.
+
+\vspace{2pt}
+{\renewcommand{\arraystretch}{1.0}\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\textwidth}p{0.785\textwidth}@{}}
+\toprule
+\textbf{Question} & \textbf{Answer}\\
+\midrule
+FID and IS: how many images, and is that enough? (Tanmayi) & 3,956 generated per model against 10,000 real photos: 4,000 painted, less the 44 caption and seed pairs the safety checker blacked out in any model, so every model is scored on the same captions and noise. Of the five checks fixed in advance, three pass; the other two fail on a single tie, BERT against CLIP through the connector, which KID reads as equivalent. CLIP is best on every measure (FID 22.8, KID$\times$1000 4.16, IS 33.3) and T5 is worst (24.6, 5.02, 31.2). Real photos score an FID of 11.5 at the same size.\\[1pt]
+Which text encoder? (Mukul) & CLIP. Routing CLIP through the connector alone costs 2.0 points of object recall [0.5, 3.5] and is worse on KID, CLIPScore and VQAScore. Behind the same connector, BERT and T5 find the named objects about as often as CLIP does through it (no recall difference shown either way), but they follow the whole caption less well: both lose about one CLIPScore point and 0.03 to 0.05 of VQAScore, and BERT, in a split we did not plan, loses most on captions that name several objects.\\[1pt]
+How do the models respond to guidance? (Praniti) & The same way for all four models. From guidance 3 to 7.5, recall rises by 2.5 to 4.6 points and CLIPScore by about one point; from 7.5 to 12 recall stops rising (only T5 gains another 1.5) while KID keeps getting worse, from about 2.3 at guidance 3 to 4.5 at 7.5 and 6.1 at 12. Guidance 7.5 is a fair place to compare, and the pre-registered rule applied there keeps CLIP: no connector has higher development recall.\\[1pt]
+Does the picture match the prompt? (Praniti) & For the subject, yes; for the rest of the list, less so through a connector. On 17 test captions CLIP draws a named object that all three connectors miss; in four of the six we show it is a second object, such as the birds around a bear. On stress prompts naming several objects, BERT and T5 pass 11 to 13 points less often than CLIP, and colour binding, which CLIP passes 7 times in 120, passes about once in 120 through any connector.\\[1pt]
+When is a missing object lost for good? (Santhoshkumar) & Gradually, not at once. Repaint a failing painting from its own starting noise with fresh randomness and the missing object comes back 49\% of the time; keep the first 12 of 30 steps and it comes back 23\% of the time. VQAScore, our second judge, sees the same slope. Milestone 2's commit step, when a word's attention map settles, is not a point of no return: a shuffled commit step does almost as well ($p = 0.23$).\\[1pt]
+Rewind or repaint? (Santhoshkumar) & Rewinding keeps the picture. After 8 steps, 13\% of futures bring the object back and keep the picture, against 0.1\% for repainting. Rewinding also had to bring the object back at least 60\% as often as repainting, our pre-registered bar. By the Milestone 2 judges, which decide presence, it does so 62\% as often [54, 70], not clear of the bar, so the registered test fails; by VQAScore, the second judge, 68\% [61, 75], which clears it. Six futures drawn after 12 steps rescue 45\% of failing paintings without losing the picture.\\[1pt]
+Can the model learn our own objects? (all four) & Yes. A LoRA trained on 66 or 67 photos of each object makes our first project's classifier recognise it in 95\% of pictures, against 34\% for the plain name (+61 points [47, 74], 189 picture pairs); the smartwatch goes from 2\% to 98\%. FID and KID against held-out photos improve for all four objects, though 28 or 29 photos make both rough. Against our prediction, a cup in the same picture survives more often with the LoRA than without (58\% against 34\%), on too few pairs to rely on.\\[1pt]
+When does checking early pay? (Santhoshkumar) & Not on COCO captions. Painting first and checking the finished picture finds 97.4\% of objects at 33.7 network calls per caption; a watchdog that restarts a painting when the Milestone 2 draft flags it finds 96.3\% at 35.4. At equal cost, checking afterwards finds 0.9 to 1.2 points more, clearly so at two of the three thresholds, as the cost rule predicted: a 5-call draft pays only when more than 17\% of paintings fail, and 7.2\% do here.\\
+\bottomrule
+\end{tabular}}
+
+\vspace{3pt}
+\noindent\textbf{The brief, item by item.} FID and Inception Score, with the number of generated and real images and why that is enough: Section~II, Table~\ref{tab:quality} and Fig.~\ref{fig:fidn}. Qualitative prompt against image: Section~V and Fig.~\ref{fig:gallery}. Sensitivity to the embedding choice and to guidance: Sections~III and IV. Visual comparison of models: Figs.~\ref{fig:guidance} and \ref{fig:gallery}. Fine-tuned models scored against images not used for fine-tuning: Sections~II and VIII, and Table~\ref{tab:saw} lists what every trained part saw. Evaluation notebook: \href{https://github.com/tanmayi123/from-words-to-worlds/tree/654f7285b2627972c0f84254d8abe631133b7bc4/milestone-3}{\texttt{milestone-3/} at commit \texttt{654f728}}.
+
+\vspace{2pt}
+\noindent\textbf{Who did what.} Tanmayi: the real-photo reference (10,000 COCO train2017 photos and a disjoint 4,000-photo floor, excluding the LoRA and connector-training photos) and the shared M3 scoring code; the encoder-comparison scoring (FID, KID with intervals, IS, CMMD, CLIPScore, recall, and the Holm and equivalence readings); the five sample-size checks, the per-model sensitivity check and the floor at 3,956 photos; the leakage check (105 overlapping captions) and the rerun without them; the results manifest; and the test images of CLIP through the connector for seed 0 and \texttt{eval\_500}. Mukul: the three connectors, the BERT seed-0 and all T5 test images, and the three-seed sampler schedule comparison. Praniti: eleven of the twelve development cells, their scoring and curves, the guidance panel, the failure gallery and the seed-1 test images of CLIP through the connector. Santhoshkumar: the shared script, the pre-registration, the CLIP and remaining BERT images, the futures experiment, the checking replay, the stress prompts, VQAScore, the Project 1 objects and this report.
+}]
+
+\section{Shared setup}
+
+\textit{Models.} Everything runs on Stable Diffusion 1.5 \cite{rombach} in half precision through the Milestone 2 protocol (\texttt{m2-v1}, sha256 starting \texttt{8b9a2185}), unchanged: DDIM \cite{song} with 30 steps, leading spacing, guidance 7.5 \cite{ho} and $\eta = 0$, the starting noise for caption $i$ under seed id $s$ drawn on the CPU from seed $100000s + i$, and the safety checker on. Four models feed it a caption. (1) CLIP: the model's own ViT-L/14 text encoder \cite{radford}. (2) CLIP through the connector (CLIP conn.\ in figures and tables): the control that measures what the connector itself loses. (3) BERT \cite{devlin} and (4) T5 \cite{raffel}, each through its own connector. T5 replaces the GPT-2 encoder of our original plan because, before any training, its states are much closer to CLIP's (linear CKA 0.60 against 0.13 for GPT-2, Milestone 2). A connector is a small transformer whose 77 learned query slots read the encoder's token states and write the $77 \times 768$ states the UNet expects. All three were trained for 8,000 steps on captions alone to reproduce CLIP's states (the first stage of Milestone 2's plan) and ended at a held-out cosine similarity of 0.904 (BERT), 0.913 (T5) and 0.970 (CLIP through the connector) to CLIP's states. For a connector model the empty prompt of classifier-free guidance also goes through the connector, so the UNet never sees CLIP's own text states. The comparison therefore asks how well each encoder can be mapped onto CLIP's states, not how good each encoder is on its own.
+
+\textit{One script, every machine.} One script paints for all four of us (\texttt{m3\_generate.py}, 12 tests). It refuses to run under any other protocol file. On the laptop that made the Milestone 2 pictures it reproduces them exactly (10 of 10, largest pixel difference 0). Every other machine first passed the same check: identical starting noise and timesteps, and pictures within the rounding expected between different GPUs (a mean of 1.74 of 255 on a Colab T4).
+
+\textit{The final model.} Rewind-SD: Stable Diffusion 1.5 with its own CLIP text encoder at guidance 7.5, run through our sampler, which records attention, makes drafts, rewinds and draws futures, and paints pixel for pixel what the pipeline paints. The pre-registration fixed the rule in advance: a connector model replaces CLIP only if its development recall is higher (interval of the paired difference above 0) and its KID is no worse by more than 0.5; a tie keeps CLIP, which needs no extra network. No connector cleared it. At guidance 7.5 on the 470 development captions, the recall differences against CLIP were $-0.57$ [$-2.34$, 1.32] points for CLIP through the connector, 0.00 [$-1.83$, 2.03] for BERT and $-1.91$ [$-3.95$, 0.19] for T5, and every connector's KID was worse, by 0.29 to 0.54. Rewind-SD keeps CLIP.
+
+\textit{Pre-registration and statistics.} The pre-registration was written on November 30, before any Milestone 3 test image was scored. The registered version, \texttt{m3\_preregistration.md} in \texttt{milestone-3/}, has not changed since (its sha256 begins \texttt{27df5e70}); decisions taken later are listed in Section~X. Intervals are 95\% bootstrap intervals over captions (2,000 resamples, seed 0), with a caption's seeds, objects and futures resampled together, and paired comparisons resample the same captions on both sides. Each experiment's hypotheses form one Holm family \cite{holm}. A difference reads \textsc{different} when its interval excludes 0 (Holm-adjusted for the primary measure, 95\% for secondary measures), \textsc{equivalent} when its 90\% interval lies inside a margin fixed in advance (two one-sided tests \cite{schuirmann}; recall 1 point, KID 0.5, CLIPScore 0.15, VQAScore 0.01) and \textsc{not shown} otherwise. KID is given $\times$1000 throughout. Object presence uses the Milestone 2 judges: Faster R-CNN \cite{ren} at 0.5 or OWL-ViT \cite{minderer} at 0.1, which matched people's verdicts 92\% of the time in Milestone 2. A second judge, VQAScore \cite{linvqa} with CLIP-FlanT5-XL, is used only for evaluation: no detector, policy or checker uses it, so no method is graded by a judge it was built on. It answers ``Is there a \{class\} in the image?'' for objects (we count a probability of 0.5 or more as present) and scores the whole caption against the whole picture.
+
+\begin{table}[t]
+\caption{What every trained part saw, and what it is scored on}
+\label{tab:saw}
+\centering\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\columnwidth}>{\raggedright\arraybackslash}p{0.315\columnwidth}>{\raggedright\arraybackslash}p{0.315\columnwidth}@{}}
+\toprule
+Part & Trained on & Scored on \\
+\midrule
+SD 1.5, CLIP, Inception and all judges & pretrained by others; we train none of them & \\
+Three connectors (Sec.~I) & COCO training captions, text only & test captions; 105 of 2,000 repeat a training caption (Sec.~III) \\
+Milestone 1 LoRA & 3,000 COCO train2017 photos & not used here; its photos are kept out of the FID reference \\
+Four object LoRAs (Sec.~VIII) & 66 or 67 Project 1 training photos each & 28 or 29 validation and test photos per object \\
+Project 1 classifier & Project 1 training photos & its test photos (99.4\%), then our pictures \\
+Milestone 2 watchdog (Sec.~IX) & Milestone 2 development paintings & held-out test paintings, 839 captions \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\caption{The four models on the test captions. FID, KID, CMMD and IS use 3,956 images per model (\texttt{eval\_2000}, seed ids 0 and 1, the 44 blacked-out pairs removed from every model) against 10,000 COCO photos; the floor is 3,956 further photos scored against the same reference. Recall, CLIPScore and VQAScore use \texttt{eval\_500} under seed ids 0 to 2 (about 1,700 named objects per model). Black: the model's own images, of the 4,000 painted, that the safety checker blacked out. Intervals are 95\% bootstrap intervals over captions. IS: mean $\pm$ standard deviation over 10 splits. Bold: best of the four models on each measure.}
+\label{tab:quality}
+\centering\small\setlength{\tabcolsep}{4.7pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Model & Black & FID & KID$\times$1000 & CMMD & IS & Recall (\%) & CLIPScore & VQAScore \\
+\midrule
+CLIP & 16 & \textbf{22.83} & \textbf{4.16} [3.78, 4.66] & \textbf{0.500} & \textbf{33.3} $\pm$ 1.6 & \textbf{94.4} [93.0, 95.6] & \textbf{26.70} & \textbf{0.775} \\
+CLIP through the connector & 11 & 23.70 & 4.74 [4.34, 5.27] & 0.559 & 32.4 $\pm$ 1.0 & 92.4 [90.7, 94.0] & 25.75 & 0.737 \\
+BERT through the connector & 17 & 23.50 & 4.67 [4.26, 5.18] & 0.539 & 31.2 $\pm$ 1.6 & 91.6 [89.9, 93.3] & 24.61 & 0.688 \\
+T5 through the connector & 11 & 24.62 & 5.02 [4.63, 5.52] & 0.673 & 31.2 $\pm$ 1.5 & 92.5 [90.9, 94.1] & 24.70 & 0.706 \\
+\midrule
+Real photos (floor) & & 11.52 & $-0.01$ [$-0.05$, 0.04] & 0.002 & 31.6 $\pm$ 2.0 & & & \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{How many images, and why that is enough}
+
+\textit{Design.} Each model paints all 2,000 test captions (\texttt{eval\_2000}) under seed ids 0 and 1. The reference is 10,000 COCO \cite{lincoco} train2017 photos, none of them used in any fine-tuning: the 3,000 photos behind the Milestone 1 LoRA are left out. A second, disjoint set of train2017 photos gives the real-photo floor: the score that real pictures get against the same reference. Every image is centre-cropped, resized to 512 and passed through the same Inception network \cite{szegedy} as in Milestone 2. The safety checker blacks out 3 to 9 of each model's 2,000 images per seed, and 44 of the 4,000 caption and seed pairs are black in at least one model. We drop those 44 pairs from every model, and cut the floor to the same 3,956 photos by a fixed random draw, so that all four models are scored on identical captions and starting noise.
+
+The Fr\'echet Inception Distance (FID) \cite{heusel} is biased upward at small sizes, so five checks were fixed in advance to show the size is enough: (1) it is above the 2,048 Inception dimensions, so the covariance has full rank; (2) CLIP's FID at 1,000, 2,000, 4,000 and all of its images, with the value extrapolated to unlimited images \cite{chong}, fitted only on 5,000 images and more; (3) the seed-0 half and the seed-1 half must rank the models the same way; (4) so must 2,000 and 3,956 images; (5) the Kernel Inception Distance (KID) \cite{binkowski} and the CLIP Maximum Mean Discrepancy (CMMD) \cite{jayasumana} must rank them as FID does. FID is reported as a description; KID, which is unbiased at any size, carries the intervals and tests. The Inception Score \cite{salimans} uses the same images in 10 splits.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fid_vs_n.pdf}
+\caption{FID of CLIP (model 1) against the number of generated images, on an axis linear in $1/n$, where the bias of FID is close to a straight line \cite{chong}. The dashed line is fitted on the 15 sizes from 5,000 to 9,960 images and extrapolated to unlimited images (15.1). At 3,956 images, the size every model is compared at, FID is about 8 points above that limit.}
+\label{fig:fidn}
+\end{figure}
+
+\textit{Results.} Table~\ref{tab:quality} gives the scores. CLIP is best on every measure. The five checks: (1) 3,956 is above 2,048. (2) CLIP's FID falls from 50.1 at 1,000 images to 32.0, 22.9 and 18.2 at 2,000, 4,000 and 9,960 (Fig.~\ref{fig:fidn}; 9,960 because its 40 blacked-out images are left out), and the extrapolated value for unlimited images is 15.1. At our size FID overstates that limit by about 8 points, which is why models are compared only at equal sizes and our FIDs should not be set beside numbers published at other sizes. (3) and (4) fail, for one reason. CLIP ranks first and T5 last in every split, but BERT and CLIP through the connector swap places: BERT is behind in the seed-0 half (31.85 against 31.74) and ahead in the seed-1 half (31.23 against 31.80), and it trails by 0.02 at 2,000 images but leads by 0.20 at 3,956. Their paired KID difference, $-0.08$ [$-0.41$, 0.26], lies inside the 0.5 margin, so we read it as a tie, not a ranking. (5) KID and CMMD rank the four models exactly as FID does. Removing only each model's own blacked-out images instead of the shared 44 pairs leaves 3,983 to 3,989 images per model, moves FID by at most 0.07 and KID$\times$1000 by at most 0.01, and keeps the ranking. The Inception Score rewards confident, varied class predictions rather than realism: CLIP's pictures score higher than real photos (33.3 against 31.6), so we report it and draw no conclusion from it.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{e1_diffs.pdf}
+\caption{The four pre-registered encoder comparisons on every measure. Each difference is the first model minus the second (for KID, lower is better, so a positive difference means the first model is worse). Thick bars are 90\% intervals, which decide \textsc{equivalent} when they lie inside the shaded margin; thin lines are the intervals that decide \textsc{different} (Holm-adjusted for recall, the primary measure; 95\% for the rest). Recall: 425 captions under three seeds; KID: 3,956 images; CLIPScore and VQAScore: \texttt{eval\_500} under three seeds (about 1,500 caption and seed pairs).}
+\label{fig:e1}
+\end{figure*}
+
+\section{Which text encoder?}
+
+\textit{Design.} Four comparisons form one Holm family: CLIP through the connector against CLIP, which measures the connector; BERT against CLIP through the connector; T5 against CLIP through the connector; and T5 against BERT. The primary measure is object recall on the 425 \texttt{eval\_500} captions that name at least one object the judges can check, under three seeds, paired caption by caption; KID on 3,956 images, CLIPScore \cite{hessel} and VQAScore are secondary. Paired measures drop a caption and seed pair when either side of that comparison is black. The pre-registration required that no test caption equal a connector-training caption. Of the 2,000 test captions, 105 (23 of the 425 used for recall) do, word for word, though attached to different photos. Rerunning every comparison without them changes no reading (recall differences $-2.11$, $-0.87$, $+0.19$ and $+1.06$ points).
+
+\textit{Results.} Fig.~\ref{fig:e1} shows all sixteen readings. (a) The connector costs something on every measure: CLIP through it finds 2.00 points fewer objects than CLIP ($-3.49$ to $-0.53$ after Holm, \textsc{different}), with KID $+0.59$, CLIPScore $-0.94$ and VQAScore $-0.038$, all \textsc{different}. (b, c) Behind the same connector, BERT and T5 change recall by $-0.71$ and $+0.18$ points, \textsc{not shown}: the intervals, about three points wide, cannot rule out a difference of one point either way, so this is not evidence that the encoders are equal. On KID, BERT is \textsc{equivalent} to CLIP through the connector and T5 is \textsc{not shown} either way. But both follow the whole caption less well: CLIPScore $-1.16$ and $-1.06$, VQAScore $-0.050$ and $-0.031$, all \textsc{different}. CLIPScore could be suspected of favouring CLIP, since it uses CLIP's own image and text towers; VQAScore answers with FlanT5 and agrees. (d) T5 beats BERT on VQAScore ($+0.018$ [0.006, 0.029]) and loses to it on KID ($+0.35$ [0.04, 0.64], not after Holm; Section~X, item 10); recall and CLIPScore do not separate them.
+
+Recall asks whether each named object appears somewhere in the picture; CLIPScore and VQAScore ask whether the picture is the caption. Behind the connector, BERT and T5 show no clear loss on the first test and a clear loss on the second, which points to what a first-stage connector loses: not the nouns, but how they are put together.
+
+\textit{Exploratory, not pre-registered.} Splitting the recall test by how many objects a caption names shows where the encoders part ways. On the 293 captions that name one object, BERT is 1.1 points above CLIP through the connector; on the 132 that name two or more, it is 2.7 points below ($-4.6$ to $-0.8$). T5 leans the same way more weakly ($+1.0$ and $-0.7$, neither interval excluding zero), and the connector's own cost against CLIP is about the same in both groups ($-2.3$ and $-1.7$). We did not plan this split and do not correct it for multiple comparisons, so we offer it as a lead that fits Section~V: the BERT connector loses objects when a caption names more than one.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{dev_curves.png}
+\caption{Development curves: object recall, KID$\times$1000 and CLIPScore against guidance for the four models (470 development captions, the 30 blacked out in any cell removed from every cell; seed 0; DPM-Solver++ with 10 steps; 95\% bootstrap intervals over captions). The final-model rule is applied at guidance 7.5. Blacked-out images per cell at guidance 3, 7.5 and 12: CLIP 6, 5, 6; CLIP through the connector 4, 1, 1; BERT 7, 3, 1; T5 7, 2, 3.}
+\label{fig:dev}
+\end{figure*}
+
+\section{Sensitivity to guidance}
+
+\textit{Design.} We painted the 500 development captions with all four models at guidance 3, 7.5 and 12, using DPM-Solver++ \cite{lu} with 10 steps, which Milestone 2 showed matches 30-step DDIM on recall and KID while taking 37\% of its time. Thirty captions are black in at least one of the twelve cells, so every curve uses the other 470 (524 objects), paired across models and guidance values. At 470 images FID is unstable, so this section uses KID, and reads the shape of each curve rather than its level.
+
+\textit{Results.} The four models respond to guidance the same way (Fig.~\ref{fig:dev}). From guidance 3 to 7.5, recall rises by 2.5 to 4.6 points (CLIP from 89.9\% to 92.9\%) and CLIPScore by 0.8 to 1.0. From 7.5 to 12, recall stops rising for CLIP, CLIP through the connector and BERT (changes of $-0.8$ to $-1.0$ points), and only T5 gains another 1.5. KID rises with guidance for every model: 2.2 to 2.5 at guidance 3, 4.2 to 4.7 at 7.5 and 5.7 to 6.6 at 12. Stronger guidance trades realism for alignment, and past 7.5 it buys almost no more objects. CLIP keeps the highest CLIPScore at every guidance value, and the BERT and T5 curves sit about two points below it everywhere, so no guidance value closes the alignment gap of Section~III.
+
+Fig.~\ref{fig:guidance} shows the two captions fixed in advance for this panel. Because every model starts from the same noise, the four pictures of a caption share their layout, and what changes is what the text asked for. In ``a dark horse laying on the ground by some grass'', CLIP and CLIP through the connector paint the horse lying down and BERT and T5 paint it standing, at every guidance value: the clearest single picture of the VQAScore result, an object that is present while the caption is not followed.
+
+\begin{figure*}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{0.6pt}
+\newcommand{\gw}{0.112\textwidth}
+\begin{tabular}{@{}r cccc@{\hspace{8pt}}cccc@{}}
+& \multicolumn{4}{c}{``A woman plays a video game with a controller.''} & \multicolumn{4}{c}{``a dark horse laying on the ground by some grass''}\\
+& CLIP & CLIP conn. & BERT & T5 & CLIP & CLIP conn. & BERT & T5\\
+\rotatebox{90}{\hspace{14pt}g = 3} & \tl{\gw}{guid_woman_clip_g3.jpg} & \tl{\gw}{guid_woman_cc_g3.jpg} & \tl{\gw}{guid_woman_bert_g3.jpg} & \tl{\gw}{guid_woman_t5_g3.jpg} & \tl{\gw}{guid_horse_clip_g3.jpg} & \tl{\gw}{guid_horse_cc_g3.jpg} & \tl{\gw}{guid_horse_bert_g3.jpg} & \tl{\gw}{guid_horse_t5_g3.jpg}\\
+\rotatebox{90}{\hspace{12pt}g = 7.5} & \tl{\gw}{guid_woman_clip_g7p5.jpg} & \tl{\gw}{guid_woman_cc_g7p5.jpg} & \tl{\gw}{guid_woman_bert_g7p5.jpg} & \tl{\gw}{guid_woman_t5_g7p5.jpg} & \tl{\gw}{guid_horse_clip_g7p5.jpg} & \tl{\gw}{guid_horse_cc_g7p5.jpg} & \tl{\gw}{guid_horse_bert_g7p5.jpg} & \tl{\gw}{guid_horse_t5_g7p5.jpg}\\
+\rotatebox{90}{\hspace{13pt}g = 12} & \tl{\gw}{guid_woman_clip_g12.jpg} & \tl{\gw}{guid_woman_cc_g12.jpg} & \tl{\gw}{guid_woman_bert_g12.jpg} & \tl{\gw}{guid_woman_t5_g12.jpg} & \tl{\gw}{guid_horse_clip_g12.jpg} & \tl{\gw}{guid_horse_cc_g12.jpg} & \tl{\gw}{guid_horse_bert_g12.jpg} & \tl{\gw}{guid_horse_t5_g12.jpg}\\
+\end{tabular}
+\caption{The four models across guidance on the two development captions fixed in advance for this panel, the first two of eight drawn at random before any score existed (seed 0, DPM-Solver++ with 10 steps). Every picture of a caption starts from the same noise. CLIP and CLIP through the connector lay the horse down; BERT and T5 stand it up at every guidance value.}
+\label{fig:guidance}
+\end{figure*}
+
+\textit{Sampler schedules, three seeds (not pre-registered).} Milestone 2 compared four timestep schedules for DPM-Solver++ on one seed, and the Milestone 2 feedback asked for more seeds. The Milestone 2 pictures had been lost, so we painted the comparison again under three seeds; the new seed-0 scores match the Milestone 2 report to three decimals, which doubles as a reproduction check. On the 1,466 caption and seed pairs that no schedule blacked out (1,634 objects), recall is flat at 93.0\% to 94.1\%, and KID ranks leading spacing 4.91, Karras \cite{karras} 5.01, Align Your Steps \cite{sabour} 5.63 and trailing spacing \cite{lintrailing} 6.87. Only trailing spacing is clearly worse (4.91 [4.49, 5.87] against 6.87 [6.28, 8.05]), so leading spacing, which the protocol uses, stays.
+
+\section{Does the picture match the prompt?}
+
+Two kinds of evidence answer this: pictures chosen by stated rules, and the Milestone 2 stress prompts. Fig.~\ref{fig:guidance} showed two captions fixed in advance. The failure gallery (Fig.~\ref{fig:gallery}) uses a rule stated after judging and is labelled as selected: on \texttt{eval\_500} under seeds 0 to 2, CLIP draws a named object (Faster R-CNN or OWL-ViT finds it) and all three connectors miss it (neither finds it). Seventeen captions qualify; the figure shows the first six by caption index, each at the lowest seed that qualifies. Row 2 is weak evidence: we cannot see a chair in the CLIP picture, only a dark frame at its top-right edge, which Faster R-CNN most likely took for one (score 0.84; OWL-ViT 0.04), and in all four pictures the bird stands on the table. We keep the row because the rule picked it. In four of the other five rows the object the connectors drop is not the subject but something listed beside it: the phone on a table of food and a computer, the banana beside the cheese, the bicycle among cars, the birds around a bear. The connectors still paint the subject and the scene. What they lose is the rest of the list, which is what the multi-object split in Section~III and the stress prompts below show in numbers.
+
+\begin{figure*}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{0.6pt}
+\newcommand{\gw}{0.116\textwidth}
+\newcommand{\gl}[1]{\parbox[b]{\dimexpr\gw*4+6\tabcolsep\relax}{\raggedright #1}}
+\begin{tabular}{@{}cccc@{\hspace{8pt}}cccc@{}}
+CLIP & CLIP conn. & BERT & T5 & CLIP & CLIP conn. & BERT & T5\\
+\multicolumn{4}{@{}l}{\gl{1. \emph{cell phone}: ``Table with a plate of food a drink, cell phone and a computer'' (seed 1)}} & \multicolumn{4}{l@{}}{\gl{4. \emph{bicycle}: ``People in cars, on bikes, and walking near city buildings.'' (seed 1)}}\\
+\tl{\gw}{gal_r1_clip.jpg} & \tl{\gw}{gal_r1_cc.jpg} & \tl{\gw}{gal_r1_bert.jpg} & \tl{\gw}{gal_r1_t5.jpg} & \tl{\gw}{gal_r4_clip.jpg} & \tl{\gw}{gal_r4_cc.jpg} & \tl{\gw}{gal_r4_bert.jpg} & \tl{\gw}{gal_r4_t5.jpg}\\
+\multicolumn{4}{@{}l}{\gl{2. \emph{chair}: ``A small bird sitting on a chair by a table.'' (seed 1)}} & \multicolumn{4}{l@{}}{\gl{5. \emph{banana}: ``A dessert dish includes sprigs for garnish on this banana dish.'' (seed 2)}}\\
+\tl{\gw}{gal_r2_clip.jpg} & \tl{\gw}{gal_r2_cc.jpg} & \tl{\gw}{gal_r2_bert.jpg} & \tl{\gw}{gal_r2_t5.jpg} & \tl{\gw}{gal_r5_clip.jpg} & \tl{\gw}{gal_r5_cc.jpg} & \tl{\gw}{gal_r5_bert.jpg} & \tl{\gw}{gal_r5_t5.jpg}\\
+\multicolumn{4}{@{}l}{\gl{3. \emph{banana}: ``A white plate with two slices of cheese and a whole banana unpealed.'' (seed 2)}} & \multicolumn{4}{l@{}}{\gl{6. \emph{bird}: ``A black bear is surrounded by black birds on grass.'' (seed 1)}}\\
+\tl{\gw}{gal_r3_clip.jpg} & \tl{\gw}{gal_r3_cc.jpg} & \tl{\gw}{gal_r3_bert.jpg} & \tl{\gw}{gal_r3_t5.jpg} & \tl{\gw}{gal_r6_clip.jpg} & \tl{\gw}{gal_r6_cc.jpg} & \tl{\gw}{gal_r6_bert.jpg} & \tl{\gw}{gal_r6_t5.jpg}\\
+\end{tabular}
+\caption{Selected failures, not a random sample: six of the 17 test captions on which CLIP draws a named object (in italics) that all three connectors miss (\texttt{eval\_500}, DDIM with 30 steps, guidance 7.5; first six by caption index, each at the lowest seed that qualifies). All four pictures of a row start from the same noise. Row 2 is doubtful: only Faster R-CNN found the chair, probably in the dark frame at the top-right edge of the CLIP picture.}
+\label{fig:gallery}
+\end{figure*}
+
+\textit{Stress prompts (not pre-registered).} We reran the Milestone 2 stress prompts, 40 prompts in each of five families under three seeds, through all four models (2,400 pictures). In every family, CLIP's pass rate falls inside the interval of the Milestone 2 baseline, which was painted with another sampler (PNDM \cite{pndm}), so the families are as hard as before (Table~\ref{tab:stress}). The connectors split by family. On prompts that name several objects, BERT and T5 pass 12.9 and 10.8 points less often than CLIP in paired comparisons (BERT's one blacked-out picture dropped), with intervals clear of 0, and draw every named object 17 and 20 points less often; CLIP through the connector loses 6.7 points, with an interval that just reaches 0. Colour binding, which CLIP passes 7 times in 120, passes once in 120 through BERT and T5 and once in 119 through the connector ($-5.0$ points [$-10.0$, $-0.8$] each). Counting goes the other way: CLIP through the connector passes 7.5 points more often than CLIP [1.7, 13.3]. Spatial prompts show no difference, and neither does word order, which our judges cannot really test, since they report which objects are present and not their roles.
+
+\begin{table}[t]
+\caption{Stress prompts: pass rate (\%) by family, 120 pictures per model and family (40 prompts, three seeds). A blacked-out picture counts as a fail; the paired differences in the text drop it. Bold: different from CLIP, paired interval clear of 0. M2: the Milestone 2 CLIP baseline (PNDM sampler \cite{pndm}).}
+\label{tab:stress}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Family & M2 & CLIP & CLIP conn. & BERT & T5\\
+\midrule
+Several objects & 12.9 & 16.7 & 10.0 & \textbf{4.2} & \textbf{5.8}\\
+Counting & 29.2 & 23.3 & \textbf{30.8} & 24.2 & 30.0\\
+Colour binding & 3.3 & 5.8 & \textbf{0.8} & \textbf{0.8} & \textbf{0.8}\\
+Spatial relation & 20.8 & 19.2 & 20.0 & 20.0 & 19.2\\
+Word order & 52.5 & 55.8 & 58.3 & 51.7 & 48.3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{When is a missing object lost for good?}
+
+\textit{Question.} In Milestone 2 a five-step draft made after the first step predicted which objects would go missing (AUROC 0.947), and a word's commit step marked when its attention settled: the first step after which its attention map keeps a Pearson correlation of at least 0.8 with its final layout. Neither says whether the object is already lost at that point. That needs an intervention: keep the painting up to step $k$, let the rest run differently, and count how often the object comes back. Physics has a name for that share. The committor of a state is the probability that a process continued from it ends in a given outcome \cite{bolhuis}. Theory predicts that diffusion models settle what an image contains within narrow windows of the sampling process \cite{lichen,biroli,sclocchi}; the committor measures where those windows fall for one object at a time.
+
+\textit{Design (pre-registered).} From Milestone 2's 2,553 test paintings (rows 1000 to 1999 of \texttt{eval\_2000}, seed ids 3 to 5), we took every one that was not blacked out and lost a labelled object: 184 paintings, with 190 missing objects and 149 found ones. As controls we drew at random 100 paintings in which every object was found, matched to the failing paintings on number of objects (185 objects). Each painting was first reproduced exactly as Milestone 2 painted it, and all 284 matched their stored pictures pixel for pixel. Then, from the starting noise and from the states after 4, 8 and 12 of the 30 steps, we drew six futures from each point: the painting is kept up to that point and finished with DDIM at $\eta = 1$, which adds fresh noise at every remaining step. Each future's noise comes from its own fixed seed, drawn on the CPU, so any future can be reproduced exactly; one we reproduced matched to the pixel. In all we drew 6,816 futures (21 blacked out), at 2.5\,s each on an RTX 5070 laptop GPU. Both judges scored every future. An object's committor $q(k)$ is the share of its six futures from step $k$ in which it is present. A future keeps the picture when its LPIPS \cite{zhang} distance to the original is under 0.40, the threshold from Milestone 1. The pre-registration fixed four hypotheses: H1, a missing object's $q$ falls from the starting noise to step 12; H2, the commit step marks a point of no return; H3, futures from step 8 fix the painting and keep it more often than futures from the starting noise do, and fix it at least 60\% as often; H4, found objects in control paintings stay found ($q(12) \geq 0.9$).
+
+\begin{table*}[t]
+\caption{Pre-registered readings of the futures experiment (184 failing and 100 control paintings; one-sided $p$, Holm across H1 to H3). The pre-registration asks for both judges; the Milestone 2 judges, which chose the failing paintings, give the primary reading.}
+\label{tab:futures}
+\centering\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Milestone 2 judges} & \multicolumn{3}{c}{VQAScore}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Reading & Estimate [95\%] & $p$ (Holm) & Verdict & Estimate [95\%] & $p$ (Holm) & Verdict\\
+\midrule
+H1: fall in $q$, steps 0 to 12 (190 objects) & 0.268 [0.217, 0.319] & $<$0.002 & supported & 0.221 [0.177, 0.266] & $<$0.002 & supported\\
+H2: $D$ at the commit step (84 objects) & 0.159 [0.111, 0.208] & 0.45 & not supported & \multicolumn{3}{c}{not rerun}\\
+\quad placebo, commit steps shuffled within class & 0.152 [0.136, 0.168] & & & & & \\
+H3a: fix and keep, step 8 minus step 0 & 0.132 [0.100, 0.170] & & holds & 0.173 [0.135, 0.217] & & holds\\
+H3b: fix rate, step 8 over step 0 ($\geq$0.6) & 0.62 [0.54, 0.70] & & not shown & 0.68 [0.61, 0.75] & & holds\\
+H3: both parts & & 0.45 & not supported & & $\leq$0.014 & supported\\
+H4: $q(12)$, control objects ($\geq$0.9) & 0.987 [0.975, 0.996] & & above 0.9 & 0.976 [0.958, 0.992] & & above 0.9\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textit{Results.} Table~\ref{tab:futures} lists the readings; Fig.~\ref{fig:committor} shows the curves.
+
+\textit{H1: lost gradually.} For missing objects $q$ falls from 0.49 [0.44, 0.55] at the starting noise to 0.43, 0.31 and 0.23 [0.18, 0.27] after 4, 8 and 12 steps, a drop of 0.27 [0.22, 0.32]. The starting noise does not doom a missing object: a different random path from the same noise paints it half the time. By step 12, four tenths of the way through, that chance has halved. Found objects stay found, at 0.96 to 0.99 in failing and control paintings alike (H4: 0.987 [0.975, 0.996] after 12 steps).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig1_committor.png}
+\caption{The committor: for each object, the share of six futures from a rewind point in which it is present (Milestone 2 judges; 95\% bands over captions). A missing object's chance of coming back falls steadily as more of the painting is kept; found objects stay found.}
+\label{fig:committor}
+\end{figure}
+
+\textit{H2: the commit step is not a point of no return.} For the 84 missing objects whose Milestone 2 commit step falls between steps 1 and 12, we compared $q$ before the commit step with $q$ at and after it. It is higher before (mean difference $D$ = 0.159 [0.111, 0.208]), but almost as much higher when the commit steps are shuffled among missing objects of the same class (2,000 shuffles, mean 0.152; $p = 0.23$, 0.45 after Holm). The loss is a slope, not a cliff at the commit step. Milestone 2 warned that the commit step is measured against the painting's own final layout and describes the loss after the fact; this test finds no sign that it marks the moment the object becomes unreachable.
+
+\textit{The second judge.} VQAScore is the more lenient judge: on the original paintings it already finds 48 of the 190 missing objects present. Its committor falls the same way, from 0.55 at the starting noise to 0.33 after 12 steps (H1: 0.221 [0.177, 0.266]), and found objects in the control paintings stay found (H4: 0.976 [0.958, 0.992]). H2 was not rerun under VQAScore (Section~X, item 6).
+
+\section{Rewind or repaint?}
+
+H3 asked whether rewinding to step 8 beats repainting from the starting noise as a repair. A future fixes a failing painting when every object it lost is present again. Part (a) holds clearly: 13.3\% [10.2, 17.0] of futures from step 8 fix the painting and keep it, against 0.1\% [0.0, 0.3] from the starting noise. Repainting brings the object back but almost never keeps the picture (0.8\% of its futures do). Part (b) asked that rewinding bring the object back at least 60\% as often as repainting. By the Milestone 2 judges it does so 62\% as often [54, 70], and the interval does not clear 60\%. By VQAScore it does so 68\% as often [61, 75], which clears the bar ($p = 0.007$, at most 0.014 after Holm), and 17.5\% of futures from step 8 fix and keep the painting against 0.2\% from the starting noise. By the Milestone 2 judges, which the pre-registration uses to decide presence (Section~I), H3 is therefore not supported; by VQAScore, the second judge, it holds. The trade-off itself is the same under both.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig2_repair.png}
+\caption{Repairing a failing painting by rewinding (184 paintings, Milestone 2 judges, 95\% bands). The later the rewind, the more of the picture survives and the less often the lost object returns. Points after step 8 are exploratory; both together are highest at step 12, the last point we tried.}
+\label{fig:repair}
+\end{figure}
+
+\textit{Exploratory, not pre-registered.} Fig.~\ref{fig:repair} shows the whole trade-off. The later the rewind, the more of the picture survives: 0.8\%, 9.7\%, 53.4\% and 91.8\% of futures keep it after 0, 4, 8 and 12 steps. The object comes back less often: 49.3\%, 42.5\%, 30.5\% and 22.5\%. Both together rise to 19.6\% [15.5, 23.6] after 12 steps, the last point we tried, so the best rewind point may lie later still. A user can draw several futures and keep one. With six futures after 12 steps, 44.6\% of failing paintings get at least one that brings the object back and keeps the picture (53.8\% by VQAScore); six repaints from the starting noise manage it for 0.5\%.
+
+Fig.~\ref{fig:surfer} shows what a late repair looks like. Every future from the starting noise paints the missing surfer, each in a new scene. After 12 steps the scene is fixed, and the surfer can only enter where there is room, small and at the edge of the frame. A late repair keeps the composition at the price of where the object can go.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{surfer.jpg}
+\caption{One failing painting, ``A man riding a surfboard on a wave in the ocean.'' (seed id 3), chosen by a fixed rule: the first failing painting in selection order with one missing object and at least one future after 12 steps that fixes it and keeps the picture (81 of the 178 failing paintings with one missing object qualify). Above each future: the judges' verdict on the man, and LPIPS to the original (kept when under 0.40). Framed: fixed and kept.}
+\label{fig:surfer}
+\end{figure*}
+
+\section{Our own objects}
+
+\textit{Design.} Each of us chose one object from our first course project, whose dataset holds photos of 73 everyday objects at $224 \times 224$: a computer keyboard (Santhoshkumar), a candle (Praniti), a table fan (Tanmayi) and a smartwatch (Mukul). For each object we trained a LoRA \cite{hu} of rank 8 on the UNet's attention, DreamBooth style \cite{ruiz}, on the object's training photos only (66 or 67 per object, upscaled to 512), with the prompt ``a photo of sks \{name\}'', 800 steps and learning rate $10^{-4}$. We then painted five prompts (the object alone, on a wooden table, in a living room, outdoors, next to a cup) under ten seeds, with the LoRA and, as the control, with the plain name and no LoRA, from the same starting noise. The judge is the first project's own classifier, a ConvNeXt-Tiny \cite{liu} that recognises the 73 objects with 99.4\% accuracy on its test photos. Our first prediction (P1) was that LoRA pictures are recognised more often than controls; the second (P2), that the cup goes missing more often with the LoRA. FID and KID compare each object's pictures with its 28 or 29 validation and test photos, which no training saw; at that size both are rough, and we report them as such.
+
+\begin{table}[t]
+\caption{Our own objects: share of pictures the Project 1 classifier recognises as the object, LoRA against the plain-name control from the same noise (pairs with a blacked-out side dropped), and FID and KID$\times$1000 against the object's held-out photos. Intervals resample prompt and seed pairs one by one (Section~X, item 9).}
+\label{tab:objects}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lcccc@{\hspace{5pt}}cc@{}}
+\toprule
+& \multicolumn{3}{c}{Recognised (\%)} & & \multicolumn{2}{c}{LoRA / control}\\
+\cmidrule(lr){2-4}\cmidrule(l){6-7}
+Object & LoRA & Ctrl & Diff.\ [95\%] & Pairs & FID & KID\\
+\midrule
+Keyboard & 87.8 & 73.2 & +14.6 [2.4, 26.8] & 41 & 256 / 287 & 77 / 118\\
+Candle & 93.8 & 29.2 & +64.6 [47.9, 77.1] & 48 & 259 / 291 & 37 / 171\\
+Table fan & 100 & 38.0 & +62.0 [48.0, 74.0] & 50 & 198 / 280 & 63 / 139\\
+Smartwatch & 98.0 & 2.0 & +96.0 [90.0, 100] & 50 & 231 / 316 & 40 / 149\\
+\midrule
+Pooled & 95.2 & 33.9 & +61.4 [54.5, 68.8] & 189 & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{Results.} P1 holds for every object (Table~\ref{tab:objects}). Pooled, the classifier names the object in 95.2\% of LoRA pictures against 33.9\% of controls (+61.4 points, 189 pairs; [46.7, 74.1] resampling prompts as registered, [54.5, 68.8] resampling pairs; 11 of the 400 pictures were blacked out and their pairs dropped). The gain is large where the plain name means something else to Stable Diffusion: ``table fan'' paints a folding paper fan and ``smartwatch'' a round watch of no particular make (Fig.~\ref{fig:objects}), so their controls are recognised 38\% and 2\% of the time, against 100\% and 98\% with the LoRA. The keyboard is the weak case, +14.6 points, because a plain keyboard already looks like ours: 73\% of controls are read as our keyboard, and the classifier itself reads only 26 of our 28 real keyboard photos right. FID and KID against the held-out photos improve for every object, which we read only as a direction.
+
+P2 went the other way. We predicted that the learned object would crowd the cup out of ``next to a cup''; instead the cup is found in 57.9\% of LoRA pictures against 34.2\% of controls (38 pairs). The effect differs by object, from the keyboard (55.6\% against 11.1\%) to the smartwatch, whose LoRA pictures never show the cup (0 of 10, against 2 of 10). The pooled interval excludes zero only when pairs are resampled one by one; resampled by seed it reaches zero, so we treat P2 as suggestive at most.
+
+\begin{figure}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{0.5pt}
+\newcommand{\ow}{0.186\columnwidth}
+\begin{tabular}{@{}r ccccc@{}}
+& control & LoRA & LoRA, & LoRA, next & training\\[-1pt]
+& & & outdoors & to a cup & photo\\
+\rotatebox{90}{\hspace{4pt}keyboard} & \tl{\ow}{obj012_ctl_plain.jpg} & \tl{\ow}{obj012_lora_plain.jpg} & \tl{\ow}{obj012_lora_out.jpg} & \tl{\ow}{obj012_lora_cup.jpg} & \tl{\ow}{obj012_real.jpg}\\[-1pt]
+& \yes & \yes & \yes & \no & \\
+\rotatebox{90}{\hspace{8pt}candle} & \tl{\ow}{obj037_ctl_plain.jpg} & \tl{\ow}{obj037_lora_plain.jpg} & \tl{\ow}{obj037_lora_out.jpg} & \tl{\ow}{obj037_lora_cup.jpg} & \tl{\ow}{obj037_real.jpg}\\[-1pt]
+& \no & \yes & \yes & \yes & \\
+\rotatebox{90}{\hspace{5pt}table fan} & \tl{\ow}{obj041_ctl_plain.jpg} & \tl{\ow}{obj041_lora_plain.jpg} & \tl{\ow}{obj041_lora_out.jpg} & \tl{\ow}{obj041_lora_cup.jpg} & \tl{\ow}{obj041_real.jpg}\\[-1pt]
+& \yes & \yes & \yes & \yes & \\
+\rotatebox{90}{\hspace{1pt}smartwatch} & \tl{\ow}{obj046_ctl_plain.jpg} & \tl{\ow}{obj046_lora_plain.jpg} & \tl{\ow}{obj046_lora_out.jpg} & \tl{\ow}{obj046_lora_cup.jpg} & \tl{\ow}{obj046_real.jpg}\\[-1pt]
+& \no & \yes & \yes & \yes & \\
+\end{tabular}
+\caption{Our four objects at seed 0: the plain-name control, the LoRA alone, outdoors and next to a cup, and one of the photos the LoRA was trained on. \yes: the Project 1 classifier recognises the object; \no: it names another. The keyboard LoRA next to a cup paints two cups and no keyboard; the table-fan and smartwatch LoRAs next to a cup paint no cup, and in the candle picture the judges report a cup that is most likely the candle's own glass jar.}
+\label{fig:objects}
+\end{figure}
+
+\section{When does checking early pay?}
+
+\textit{Design (pre-registered).} The Milestone 2 draft can flag a painting after its first step, so a watchdog could stop a painting that is going wrong and start again from a new seed. The simple alternative is to paint first and check the finished picture. We replayed both on Milestone 2's held-out test paintings: 839 captions painted under seed ids 3, 4 and 5, where the next seed is the restart and at most two restarts are allowed. The watchdog flags a painting when the frozen Milestone 2 detector's risk for any object, from the prompt and the draft after step 1, passes a threshold. Checking flags it when RetinaNet \cite{linfocal}, which is not one of the judges, scores any object low on the finished picture. Each threshold was set in advance to flag 5\%, 10\% or 20\% of the development paintings. Cost counts network calls per caption: a watchdog try costs 1 step and a 5-step draft, plus 29 steps if it is kept, and its last allowed try skips the draft; a checked try costs 30. Recall is by the Milestone 2 judges.
+
+\textit{Results.} With no check, one painting per caption finds 94.6\% [93.3, 95.9] of the objects at 30 calls. Checking the finished picture reaches 96.3\%, 97.4\% and 96.6\% at 31.6, 33.7 and 38.7 calls; the watchdog reaches 96.3\%, 95.9\% and 95.9\% at 35.4 to 36.3 calls (Fig.~\ref{fig:cost}). At the watchdog's own cost, checking finds 0.9 [$-0.1$, 1.8], 1.2 [0.2, 2.1] and 1.1 [0.3, 2.0] points more. The prediction holds: every lower bound lies above the registered margin of $-1$ point, so on COCO captions checking afterwards is at least as good as the watchdog, and it is better at two of the three thresholds. The cost rule from Milestone 2 explains it. The watchdog spends 5 calls on its draft at every try, which is worth it only when more than 5/29 = 17\% of paintings fail; here 7.2\% do. The same rule predicts the balance tips toward the watchdog on prompts that fail more often, such as the stress prompts; we have not tested that. VQAScore scored every object of the three seeds' paintings and finds 94.3\% of them present, against 94.5\% by the judges, but we did not replay the two strategies under it.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig4_cost.png}
+\caption{Cost against recall on 839 test captions (Milestone 2 judges; 95\% intervals over captions). Within each strategy, the points from left to right flag 5\%, 10\% and 20\% of development paintings. Checking the finished picture finds more objects at every cost the watchdog reaches; the gap is clear of zero at two of the three thresholds.}
+\label{fig:cost}
+\end{figure}
+
+\section{Deviations from the pre-registration}
+
+Ten things differ from the registered plan; only item 10 would change a reading. (1) \textit{Blacked-out images.} The plan had no rule for images the safety checker blacks out. On December 2, before any test image was scored, we removed the 44 caption and seed pairs that were black in any model, leaving 3,956 images per model, and cut the real-photo floor to the same size; CLIP's largest sample-size point is 9,960 images for the same reason. Removing only each model's own black images instead moves FID by at most 0.07 and KID$\times$1000 by at most 0.01 (Section~II). (2) \textit{Development set.} For the same reason, the guidance curves and the final-model rule use 470 of the 500 development captions. (3) \textit{Caption overlap.} The plan required that no test caption match a connector-training caption; 105 do (Section~III), and removing them changes no reading. (4) \textit{Sample-size checks 3 and 4} fail on the tie between BERT and CLIP through the connector (Section~II). (5) \textit{VQAScore pairing.} For the encoder comparison, VQAScore drops a pair only when one side of that comparison is black, not the full 44-pair set; using the 44-pair set moves no difference by more than 0.0005. (6) \textit{Futures.} The 21 blacked-out futures were kept and scored as black images; dropping them moves H1 from 0.268 to 0.269 and H4 from 0.987 to 0.988, and no verdict changes. The H2 placebo pool uses the 84 eligible objects, and a rewind at the commit step counts as ``at or after''; under the other convention H2 is still not supported. H2 was not rerun under VQAScore. (7) \textit{Checking replay.} VQAScore scored every object of the replay but the strategies were not replayed under it (Section~IX). (8) \textit{Wording.} One object is called a smartwatch in this report and an iWatch in the pre-registration. (9) \textit{Object intervals.} Table~\ref{tab:objects} resamples prompt and seed pairs one by one. Resampling each prompt with its ten seeds, as registered, gives a pooled interval of [46.7, 74.1], and every object's interval still excludes 0. (10) \textit{Secondary measures.} The plan's reading rule asks for Holm-adjusted intervals and gives margins for all four measures; we adjusted only recall, the primary measure, and read KID, CLIPScore and VQAScore on 95\% intervals. Adjusting them across the four comparisons as well changes one reading: T5 against BERT on KID becomes \textsc{not shown} ($p = 0.022$, 0.066 after Holm).
+
+\section{Limitations}
+
+Everything is one model, Stable Diffusion 1.5, on COCO captions. The judges undercount losses (Milestone 2's human check), so a ``fix'' means the judges now find the object, not that a person would, and the two judges disagree often enough to decide H3. Six futures per rewind point make each object's $q$ coarse (steps of one sixth); the bootstrap over captions accounts for this in the averages, not in any single object. The LPIPS threshold of 0.40 decides what ``keeping the picture'' means, and we tried only four rewind points, so the best rewind point may lie beyond step 12. FID and KID see images through an ImageNet Inception network, which rewards texture and object statistics rather than agreement with the caption; FID at our sample size overstates its limit by about 8 points, so our FIDs hold only beside each other. VQAScore is itself a learned model, more lenient than our detectors on the same pictures. The connectors are first-stage only, trained on captions to imitate CLIP, so they are expected to trail CLIP; the comparison measures that imitation, not the encoders. The second stage announced in Milestone 2 was not run for this milestone. The stress families have 40 prompts each and were not pre-registered, and the object LoRAs rest on 10 seeds and one picture per prompt and seed.
+
+\section{Toward the final presentation}
+
+The final model, Rewind-SD, runs live on one laptop GPU. The model paints a prompt from the audience step by step; an edit to the sentence rewinds the painting to an earlier step and paints it again from there; and when the judges report a missing object, six futures drawn after 12 steps are the repair measured in Section~VII, which works for 45\% of failing paintings without losing the picture.
+
+%BIBLIOGRAPHY%
+
+\end{document}
