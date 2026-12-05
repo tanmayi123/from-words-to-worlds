@@ -9,6 +9,8 @@ Tanmayi Shurpali · Santhoshkumar Chandrasekar · Praniti Sunil Kale · Mukul Sr
 
 📄 **Milestone 2 report:** [milestone-2/report/IE7615_P2_M2_Group7_report.pdf](milestone-2/report/IE7615_P2_M2_Group7_report.pdf)
 
+📄 **Milestone 3 report:** [milestone-3/report/IE7615_P2_M3_Group7_report.pdf](milestone-3/report/IE7615_P2_M3_Group7_report.pdf)
+
 ---
 
 ## I. Question
@@ -60,7 +62,11 @@ Earlier work shows that cross-attention maps fix an image's layout in the first 
 | `milestone-2/exp2/` | noise schedules on DPM-Solver++ 2M; BERT connector, stage 1 | Mukul |
 | `milestone-2/exp3/` | stress-prompt benchmark; sampler and guidance grid | Praniti |
 | `milestone-2/exp4/` | guidance and step-count sweeps; the shared scoring code (FID, KID, IS, CLIPScore, both judges) | Tanmayi |
-| `milestone-3/` | Intervention | |
+| `milestone-3/` | Evaluation and intervention: four text inputs through one protocol, possible futures, the pre-registration and its dated note, merged logs, and the report ([README](milestone-3/README.md)) | all |
+| `milestone-3/exp1/` | the shared generation script; possible futures (when a missing object is lost, rewind or repaint); stress prompts under the protocol; VQAScore; our own objects through LoRA | Santhoshkumar |
+| `milestone-3/exp2/` | the three connectors; BERT and T5 test images; noise schedules under three seeds | Mukul |
+| `milestone-3/exp3/` | the development grid; guidance curves and panel; failure gallery; prompt and image grid | Praniti |
+| `milestone-3/exp4/` | encoder scoring (FID, KID, IS, CMMD, CLIPScore, recall); the real-photo reference; sample-size, sensitivity and caption-overlap checks | Tanmayi |
 | `milestone-4/` | Final report | |
 
 Each experiment folder has its own README with what it tests, how to run it and its results.
@@ -91,6 +97,19 @@ All four members generated through one shared protocol (same captions, same star
 | When words are painted (exp1) | a word's commit step predicts whether its object goes missing (AUROC 0.68 under each of 3 seeds); only 26 of 196 lost objects are lost under every seed |
 | Seeing a missing object coming (exp1) | pre-registered, sealed, tested once on 2,553 new paintings: a 5-step draft after the first step scores AUROC 0.947 against a ceiling of 0.986 |
 | Are the judges right? (exp1) | 240 judge calls labelled blind by two of us: people agree 95% of the time (kappa 0.90); the rule's "missing" is right 97% of the time |
+
+## Milestone 3 results
+
+Four text inputs (CLIP, and CLIP, BERT and T5 each through a trained connector) through the shared protocol: 35,560 logged images, plus 6,816 futures, 2,400 stress-prompt pictures and 400 pictures of our own objects. Designs and decision rules were pre-registered before any test image was scored. Intervals are 95% bootstrap intervals over captions.
+
+| Question | Result |
+|---|---|
+| How many images, and is that enough? (exp4) | 3,956 per model against 10,000 real photos; three of five sample-size checks pass, the other two on a tie; CLIP is best (FID 22.8, KID × 1000 4.16 [3.78, 4.66], IS 33.3) and T5 worst (24.6, 5.02 [4.63, 5.52], 31.2) |
+| Which text encoder? (exp2, exp4) | CLIP: the connector alone costs 2.0 points of object recall [0.5, 3.5]; behind it BERT and T5 show no recall difference but follow the whole caption less well (CLIPScore −1.16 and −1.06, VQAScore −0.050 and −0.031); the pre-registered rule keeps CLIP |
+| Guidance and schedules (exp3, exp2) | all four models respond to guidance alike: recall rises 2.5 to 4.6 points from 3 to 7.5 and stops rising at 12 while KID worsens; under three seeds only trailing spacing is clearly worse (KID × 1000 6.87 [6.28, 8.05] against 4.91 [4.49, 5.87] for leading) |
+| When is a missing object lost for good? (exp1) | gradually: it comes back in 0.49 [0.44, 0.55] of repaints and in 0.23 [0.18, 0.27] of futures that keep the first 12 of 30 steps; the commit step is not a point of no return (p = 0.23) |
+| Rewind or repaint? (exp1) | after 8 steps 13.3% [10.2, 17.0] of futures fix the painting and keep the picture, against 0.1% for repainting; the pre-registered 60% bar on bringing objects back is missed by the Milestone 2 judges (62% [54, 70]) and cleared by VQAScore (68% [61, 75]) |
+| Our own objects (exp1) | a LoRA per object makes our first project's classifier recognise it in 95.2% of pictures against 33.9% for the plain name (+61.4 points [46.7, 74.1]) |
 
 ## V. Plan
 
